@@ -1,0 +1,1310 @@
+Pclass,Title,F_name,L_name,Sibsp,Parch,Gender,Age,Fare,Ticket,Embarked,Fam_count,No_of_Passengers,Companion_type,Age  Category,Social_status,Survived
+1,Miss,Roberta,Maioni,0,0,Female,16.0,28.8,110152,Southampton,0,3,Friends,Child,Common_person,1
+1,Miss,Gladys,Cherry,0,0,Female,30.0,28.8,110152,Southampton,0,3,Friends,Adult,Common_person,1
+1,the Countess,of (Lucy Noel Martha Dyer-Edwards),Rothes,0,0,Female,33.0,28.8,110152,Southampton,0,3,Friends,Adult,Royals,1
+1,Miss,Ruth,Taussig,0,2,Female,18.0,26.5,110413,Southampton,2,3,Family,Teen,Common_person,1
+1,Mrs,Emil (Tillie Mandelbaum),Taussig,1,1,Female,39.0,26.5,110413,Southampton,2,3,Family,Adult,Common_person,1
+1,Mr,Emil,Taussig,1,1,Male,52.0,26.5,110413,Southampton,2,3,Family,Adult,Common_person,0
+1,Mr,George Quincy,Clifford,0,0,Male,28.0,26.0,110465,Southampton,0,2,Friends,Adult,Common_person,0
+1,Mr,Walter Chamberlain,Porter,0,0,Male,47.0,26.0,110465,Southampton,0,2,Friends,Adult,Common_person,0
+1,Mr,John Edward,Maguire,0,0,Male,30.0,26.0,110469,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mr,John James,Borebank,0,0,Male,42.0,26.6,110489,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mr,Mauritz Hakan,Bjornstrom-Steffansson,0,0,Male,28.0,26.6,110564,Southampton,0,1,Solo,Adult,Common_person,1
+1,Mrs,Frank Manley (Anna Sophia Atkinson),Warren,1,0,Female,60.0,37.6,110813,Cherbourge,1,2,Family,Senior,Common_person,1
+1,Mr,Frank Manley,Warren,1,0,Male,64.0,37.6,110813,Cherbourge,1,2,Family,Senior,Common_person,0
+1,Mr,Abraham L,Salomon,0,0,Male,28.0,26.0,111163,Southampton,0,1,Solo,Adult,Common_person,1
+1,Mr,Wyckoff,Van der hoef,0,0,Male,61.0,33.5,111240,Southampton,0,1,Solo,Senior,Common_person,0
+1,Mr,Arthur H,Gee,0,0,Male,47.0,38.5,111320,Southampton,0,1,Solo,Adult,Common_person,0
+1,Miss,Jean Gertrude,Hippach,0,1,Female,16.0,29.0,111361,Cherbourge,1,2,Family,Child,Common_person,1
+1,Mrs,Louis Albert (Ida Sophia Fischer),Hippach,0,1,Female,44.0,29.0,111361,Cherbourge,1,2,Family,Adult,Common_person,1
+1,Mr,Karl Howell,Behr,0,0,Male,26.0,30.0,111369,Cherbourge,0,1,Solo,Adult,Common_person,1
+1,Mr,"Harry (""Mr E Haven"")",Homer,0,0,Male,35.0,26.6,111426,Cherbourge,0,1,Solo,Adult,Common_person,1
+1,Mr,"George (""George Arthur Brayton"")",Bradley,0,0,Male,28.0,26.6,111427,Southampton,0,1,Solo,Adult,Common_person,1
+1,Mr,"Charles Hallace (""Mr C Rolmane"")",Romaine,0,0,Male,45.0,26.6,111428,Southampton,0,1,Solo,Adult,Common_person,1
+1,Mr,Thomas Jr,Andrews,0,0,Male,39.0,0.0,112050,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mr,Roderick Robert Crispin,Chisholm,0,0,Male,28.0,0.0,112051,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mr,William Henry Marsh,Parr,0,0,Male,28.0,0.0,112052,Southampton,0,1,Solo,Adult,Common_person,0
+1,Miss,Margaret Edith,Graham,0,0,Female,19.0,30.0,112053,Southampton,0,1,Solo,Teen,Common_person,1
+1,Mr,Richard,Fry,0,0,Male,28.0,0.0,112058,Southampton,0,2,Friends,Adult,Common_person,0
+1,Mr,Joseph Bruce,Ismay,0,0,Male,49.0,0.0,112058,Southampton,0,2,Friends,Adult,Common_person,1
+1,Mr,William,Harrison,0,0,Male,40.0,0.0,112059,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mr,Henry,Blank,0,0,Male,40.0,31.0,112277,Cherbourge,0,1,Solo,Adult,Common_person,1
+1,Mrs,Carl Johan (Sigrid Posse),Lindstrom,0,0,Female,55.0,27.7,112377,Cherbourge,0,1,Solo,Adult,Common_person,1
+1,Miss,Dorothy Winifred,Gibson,0,1,Female,22.0,29.7,112378,Cherbourge,1,2,Family,Teen,Common_person,1
+1,Mrs,Leonard (Pauline C Boeson),Gibson,0,1,Female,45.0,29.7,112378,Cherbourge,1,2,Family,Adult,Common_person,1
+1,Dr,Arthur Jackson,Brewe,0,0,Male,28.0,39.6,112379,Cherbourge,0,1,Solo,Adult,"['Dr', 'Rev']",0
+1,Mrs,Edward Gifford (Catherine Elizabeth Halstead),Crosby,1,1,Female,64.0,26.6,112901,Southampton,2,1,Solo,Senior,Common_person,1
+1,Mr,Herman,Klaber,0,0,Male,28.0,26.6,113028,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mr,Christopher,Head,0,0,Male,42.0,42.5,113038,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mr,Austen,Partner,0,0,Male,45.5,28.5,113043,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mr,Henry Forbes,Julian,0,0,Male,50.0,26.0,113044,Southampton,0,1,Solo,Adult,Common_person,0
+1,Major,Archibald Willingham,Butt,0,0,Male,45.0,26.6,113050,Southampton,0,1,Solo,Adult,Militry,0
+1,Mr,Benjamin Laventall,Foreman,0,0,Male,30.0,27.8,113051,Cherbourge,0,1,Solo,Adult,Common_person,0
+1,Mr,John Bertram,Brady,0,0,Male,41.0,30.5,113054,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mr,Peter Denis,Daly,0,0,Male,51.0,26.6,113055,Southampton,0,1,Solo,Adult,Common_person,1
+1,Mr,Richard William,Smith,0,0,Male,28.0,26.0,113056,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mr,Jose Pedro,Carrau,0,0,Male,17.0,23.6,113059,Southampton,0,2,Friends,Teen,Common_person,0
+1,Mr,Francisco M,Carrau,0,0,Male,28.0,23.6,113059,Southampton,0,2,Friends,Adult,Common_person,0
+1,Mr,Milton Clyde,Long,0,0,Male,29.0,30.0,113501,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mr,Harry Elkins,Widener,0,2,Male,27.0,42.3,113503,Cherbourge,2,5,Family,Adult,Common_person,0
+1,Mr,Edwin,Keeping,0,0,Male,32.5,42.3,113503,Cherbourge,0,5,Friends,Adult,Common_person,0
+1,Miss,Amalie,Geiger,0,0,Female,35.0,42.3,113503,Cherbourge,0,5,Friends,Adult,Common_person,1
+1,Mr,George Dunton,Widener,1,1,Male,50.0,42.3,113503,Cherbourge,2,5,Family,Adult,Common_person,0
+1,Mrs,George Dunton (Eleanor Elkins),Widener,1,1,Female,50.0,42.3,113503,Cherbourge,2,5,Family,Adult,Common_person,1
+1,Miss,Elsie Edith,Bowerman,0,1,Female,22.0,27.5,113505,Southampton,1,2,Family,Teen,Common_person,1
+1,Mrs,(Edith Martha Bowerman),Chibnall,0,1,Female,28.0,27.5,113505,Southampton,1,2,Family,Adult,Common_person,1
+1,Miss,Helene Ragnhild,Ostby,0,1,Female,22.0,31.0,113509,Cherbourge,1,2,Family,Teen,Common_person,1
+1,Mr,Engelhart Cornelius,Ostby,0,1,Male,65.0,31.0,113509,Cherbourge,1,2,Family,Senior,Common_person,0
+1,Mr,Fletcher Fellows,Williams-Lambert,0,0,Male,28.0,35.0,113510,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mr,William Thomas,Stead,0,0,Male,62.0,26.6,113514,Southampton,0,1,Solo,Senior,Common_person,0
+1,Miss,Amelie,Icard,0,0,Female,38.0,40.0,113572,Southampton,0,2,Friends,Adult,Common_person,1
+1,Mrs,George Nelson (Martha Evelyn),Stone,0,0,Female,62.0,40.0,113572,Southampton,0,2,Friends,Senior,Common_person,1
+1,Master,William Thornton II,Carter,1,2,Male,11.0,30.0,113760,Southampton,3,4,Family,Child,Royals,1
+1,Miss,Lucile Polk,Carter,1,2,Female,14.0,30.0,113760,Southampton,3,4,Family,Child,Common_person,1
+1,Mr,William Ernest,Carter,1,2,Male,36.0,30.0,113760,Southampton,3,4,Family,Adult,Common_person,1
+1,Mrs,William Ernest (Lucile Polk),Carter,1,2,Female,36.0,30.0,113760,Southampton,3,4,Family,Adult,Common_person,1
+1,Mr,Hugh Roscoe,Rood,0,0,Male,28.0,50.0,113767,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mrs,Daniel Warner (Mary Graham Carmichael Farquarson),Marvin,1,0,Female,18.0,26.6,113773,Southampton,1,2,Family,Teen,Common_person,1
+1,Mr,Daniel Warner,Marvin,1,0,Male,19.0,26.6,113773,Southampton,1,2,Family,Teen,Common_person,0
+1,Mrs,Thomas (Edith Wearne),Pears,1,0,Female,22.0,33.3,113776,Southampton,1,2,Family,Teen,Common_person,1
+1,Mr,Thomas Clinton,Pears,1,0,Male,29.0,33.3,113776,Southampton,1,2,Family,Adult,Common_person,0
+1,Mr,Thomas Parham,Franklin,0,0,Male,28.0,26.6,113778,Southampton,0,1,Solo,Adult,Common_person,0
+1,Col,Archibald IV,Gracie,0,0,Male,53.0,28.5,113780,Cherbourge,0,1,Solo,Adult,"['Dr', 'Rev']",1
+1,Master,Hudson Trevor,Allison,1,2,Male,0.9,25.3,113781,Southampton,3,6,Family,Infant,Royals,1
+1,Miss,Helen Loraine,Allison,1,2,Female,2.0,25.3,113781,Southampton,3,6,Family,Infant,Common_person,0
+1,Miss,Alice,Cleaver,0,0,Female,22.0,25.3,113781,Southampton,0,6,Friends,Teen,Common_person,1
+1,Mrs,Hudson J C (Bessie Waldo Daniels),Allison,1,2,Female,25.0,25.3,113781,Southampton,3,6,Family,Teen,Common_person,0
+1,Mr,Hudson Joshua Creighton,Allison,1,2,Male,30.0,25.3,113781,Southampton,3,6,Family,Adult,Common_person,0
+1,Miss,Sarah,Daniels,0,0,Female,33.0,25.3,113781,Southampton,0,6,Friends,Adult,Common_person,1
+1,Miss,Elizabeth,Bonnell,0,0,Female,58.0,26.6,113783,Southampton,0,1,Solo,Adult,Common_person,1
+1,Mr,Stephen Weart,Blackwell,0,0,Male,45.0,35.5,113784,Southampton,0,1,Solo,Adult,Common_person,0
+1,Major,Arthur Godfrey,Peuchen,0,0,Male,52.0,30.5,113786,Southampton,0,1,Solo,Adult,Militry,1
+1,Mr,Harry Markland,Molson,0,0,Male,55.0,30.5,113787,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mr,William Thompson,Sloper,0,0,Male,28.0,35.5,113788,Southampton,0,1,Solo,Adult,Common_person,1
+1,Mrs,Alexander Oskar (Mary Aline Towner),Holverson,1,0,Female,35.0,26.0,113789,Southampton,1,2,Family,Adult,Common_person,1
+1,Mr,Alexander Oskar,Holverson,1,0,Male,42.0,26.0,113789,Southampton,1,2,Family,Adult,Common_person,0
+1,Mr,Alfred G,Rowe,0,0,Male,33.0,26.6,113790,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mr,John Bertram,Crafton,0,0,Male,28.0,26.6,113791,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mr,John Montgomery,Smart,0,0,Male,56.0,26.6,113792,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mr,Frederic Kimber,Seward,0,0,Male,34.0,26.6,113794,Southampton,0,1,Solo,Adult,Common_person,1
+1,Miss,Constance,Willard,0,0,Female,21.0,26.6,113795,Southampton,0,1,Solo,Teen,Common_person,1
+1,Mr,Charles H,Harrington,0,0,Male,28.0,21.2,113796,Southampton,0,2,Friends,Adult,Common_person,0
+1,Mr,Clarence Bloomfield,Moore,0,0,Male,47.0,21.2,113796,Southampton,0,2,Friends,Adult,Common_person,0
+1,Mr,Alexander,Cairns,0,0,Male,28.0,15.5,113798,Southampton,0,2,Friends,Adult,Common_person,0
+1,Miss,Augusta,Serepeca,0,0,Female,30.0,15.5,113798,Cherbourge,0,2,Friends,Adult,Common_person,1
+1,Col,John,Weir,0,0,Male,60.0,26.6,113800,Southampton,0,1,Solo,Senior,"['Dr', 'Rev']",0
+1,Mr,Joseph Holland,Loring,0,0,Male,30.0,45.5,113801,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mrs,Jacques Heath (Lily May Peel),Futrelle,1,0,Female,35.0,26.6,113803,Southampton,1,2,Family,Adult,Common_person,1
+1,Mr,Jacques Heath,Futrelle,1,0,Male,37.0,26.6,113803,Southampton,1,2,Family,Adult,Common_person,0
+1,Mr,Robert Williams,Daniel,0,0,Male,27.0,30.5,113804,Southampton,0,1,Solo,Adult,Common_person,1
+1,Mr,Norman Campbell,Chambers,1,0,Male,27.0,26.6,113806,Southampton,1,2,Family,Adult,Common_person,1
+1,Mrs,Norman Campbell (Bertha Griggs),Chambers,1,0,Female,33.0,26.6,113806,Southampton,1,2,Family,Adult,Common_person,1
+1,Mr,George,Wright,0,0,Male,62.0,26.6,113807,Southampton,0,1,Solo,Senior,Common_person,0
+2,Mrs,William John Robert (Dorothy Ann Wonnacott),Turpin,1,0,Female,27.0,10.5,11668,Southampton,1,2,Family,Adult,Common_person,0
+2,Mr,William John Robert,Turpin,1,0,Male,29.0,10.5,11668,Southampton,1,2,Family,Adult,Common_person,0
+1,Mr,Richard Leonard,Beckwith,1,1,Male,37.0,26.3,11751,Southampton,2,2,Family,Adult,Common_person,1
+1,Mrs,Richard Leonard (Sallie Monypeny),Beckwith,1,1,Female,47.0,26.3,11751,Southampton,2,2,Family,Adult,Common_person,1
+1,Miss,Helen Monypeny,Newsom,0,2,Female,19.0,26.3,11752,Southampton,2,1,Solo,Teen,Common_person,1
+1,Mr,Edwin Nelson Jr,Kimball,1,0,Male,42.0,26.3,11753,Southampton,1,2,Family,Adult,Common_person,1
+1,Mrs,Edwin Nelson Jr (Gertrude Parsons),Kimball,1,0,Female,45.0,26.3,11753,Southampton,1,2,Family,Adult,Common_person,1
+1,Lady,"(Lucille Christiana Sutherland) (""Mrs Morgan"")",Duff Gordon,1,0,Female,48.0,39.6,11755,Cherbourge,1,1,Solo,Adult,"['Dr', 'Rev']",1
+1,Mr,George Achilles,Harder,1,0,Male,25.0,27.7,11765,Cherbourge,1,2,Family,Teen,Common_person,1
+1,Mrs,George Achilles (Dorothy Annan),Harder,1,0,Female,25.0,27.7,11765,Cherbourge,1,2,Family,Teen,Common_person,1
+1,Mrs,Boulton (Olive Potter),Earnshaw,0,1,Female,23.0,27.7,11767,Cherbourge,1,3,Family,Teen,Common_person,1
+1,Miss,Margaret Bechstein,Hays,0,0,Female,24.0,27.7,11767,Cherbourge,0,3,Friends,Teen,Common_person,1
+1,Mrs,Thomas Jr (Lily Alexenia Wilson),Potter,0,1,Female,56.0,27.7,11767,Cherbourge,1,3,Family,Adult,Common_person,1
+1,Mrs,Edward Dale (Charlotte Lamson),Appleton,2,0,Female,53.0,25.8,11769,Southampton,2,2,Family,Adult,Common_person,1
+1,Mrs,John Murray (Caroline Lane Lamson),Brown,2,0,Female,59.0,25.8,11769,Southampton,2,2,Family,Adult,Common_person,1
+1,Mrs,Robert Clifford (Malvina Helen Lamson),Cornell,2,0,Female,55.0,25.7,11770,Southampton,2,1,Solo,Adult,Common_person,1
+1,Mr,Edward Austin,Kent,0,0,Male,58.0,29.7,11771,Cherbourge,0,1,Solo,Adult,Common_person,0
+1,Mr,Pierre,Marechal,0,0,Male,28.0,29.7,11774,Cherbourge,0,1,Solo,Adult,Common_person,1
+1,Mrs,Charles Emil Henry (Annie May Morris),Stengel,1,0,Female,43.0,27.7,11778,Cherbourge,1,2,Family,Adult,Common_person,1
+1,Mr,Charles Emil Henry,Stengel,1,0,Male,54.0,27.7,11778,Cherbourge,1,2,Family,Adult,Common_person,1
+1,Miss,Albina,Bazzani,0,0,Female,32.0,38.2,11813,Cherbourge,0,2,Friends,Adult,Common_person,1
+1,Mrs,William Robert (Emma Eliza Ward),Bucknell,0,0,Female,60.0,38.2,11813,Cherbourge,0,2,Friends,Senior,Common_person,1
+1,Mrs,Dickinson H (Helen Walton),Bishop,1,0,Female,19.0,45.6,11967,Cherbourge,1,2,Family,Teen,Common_person,1
+1,Mr,Dickinson H,Bishop,1,0,Male,25.0,45.6,11967,Cherbourge,1,2,Family,Teen,Common_person,1
+3,Mr,Edward,Lockyer,0,0,Male,28.0,7.9,1222,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,William Henry,Gillespie,0,0,Male,34.0,13.0,12233,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,"Andrew ""Andy""",Keane,0,0,Male,28.0,7.8,12460,Queenstown,0,1,Solo,Adult,Common_person,0
+1,Mr,Vivian Ponsonby,Payne,0,0,Male,23.0,23.4,12749,Southampton,0,4,Friends,Teen,Common_person,0
+1,Miss,Anne,Perreault,0,0,Female,30.0,23.4,12749,Southampton,0,4,Friends,Adult,Common_person,1
+1,Mrs,Charles Melville (Clara Jennings Gregg),Hays,1,1,Female,52.0,23.4,12749,Southampton,2,4,Family,Adult,Common_person,1
+1,Mr,Charles Melville,Hays,1,1,Male,55.0,23.4,12749,Southampton,2,4,Family,Adult,Common_person,0
+1,Mr,John Hugo,Ross,0,0,Male,36.0,40.1,13049,Cherbourge,0,1,Solo,Adult,Common_person,0
+1,Mr,Thomson,Beattie,0,0,Male,36.0,37.6,13050,Cherbourge,0,2,Friends,Adult,Common_person,0
+1,Mr,Thomas Francis,McCaffry,0,0,Male,46.0,37.6,13050,Cherbourge,0,2,Friends,Adult,Common_person,0
+1,Col,Oberst Alfons,Simonius-Blumer,0,0,Male,56.0,35.5,13213,Cherbourge,0,1,Solo,Adult,"['Dr', 'Rev']",1
+1,Dr,Max,Stahelin-Maeglin,0,0,Male,32.0,30.5,13214,Cherbourge,0,1,Solo,Adult,"['Dr', 'Rev']",1
+1,Mr,Philipp Edmund,Mock,1,0,Male,30.0,28.9,13236,Cherbourge,1,2,Family,Adult,Common_person,1
+1,Mrs,Paul (Emma Mock),Schabert,1,0,Female,35.0,28.9,13236,Cherbourge,1,2,Family,Adult,Common_person,1
+1,Miss,Gretchen Fiske,Longley,0,0,Female,21.0,26.0,13502,Southampton,0,3,Friends,Teen,Common_person,1
+1,Mrs,John C (Anna Andrews),Hogeboom,1,0,Female,51.0,26.0,13502,Southampton,1,3,Family,Adult,Common_person,1
+1,Miss,Kornelia Theodosia,Andrews,1,0,Female,63.0,26.0,13502,Southampton,1,3,Family,Senior,Common_person,1
+1,Mrs,William Baird (Alice Munger),Silvey,1,0,Female,39.0,28.0,13507,Southampton,1,2,Family,Adult,Common_person,1
+1,Mr,William Baird,Silvey,1,0,Male,50.0,28.0,13507,Southampton,1,2,Family,Adult,Common_person,0
+1,Mrs,Walter Miller (Virginia McDowell),Clark,1,0,Female,26.0,68.4,13508,Cherbourge,1,2,Family,Adult,Common_person,1
+1,Mr,Walter Miller,Clark,1,0,Male,27.0,68.4,13508,Cherbourge,1,2,Family,Adult,Common_person,0
+1,Mr,Francis Davis,Millet,0,0,Male,65.0,26.6,13509,Southampton,0,1,Solo,Senior,Common_person,0
+1,Mrs,Maxmillian (Margaretha Emerentia Stehli),Frolicher-Stehli,1,1,Female,48.0,39.6,13567,Cherbourge,2,2,Family,Adult,Common_person,1
+1,Mr,Maxmillian,Frolicher-Stehli,1,1,Male,60.0,39.6,13567,Cherbourge,2,2,Family,Senior,Common_person,1
+1,Miss,Hedwig Margaritha,Frolicher,0,2,Female,22.0,49.5,13568,Cherbourge,2,1,Solo,Teen,Common_person,1
+1,Mrs,Lucien Philip (Mary Eloise Hughes),Smith,1,0,Female,18.0,30.0,13695,Southampton,1,2,Family,Teen,Common_person,1
+1,Mr,Lucien Philip,Smith,1,0,Male,24.0,30.0,13695,Southampton,1,2,Family,Teen,Common_person,0
+1,Mr,Jakob,Birnbaum,0,0,Male,25.0,26.0,13905,Cherbourge,0,1,Solo,Teen,Common_person,0
+3,Miss,Bridget,O'Driscoll,0,0,Female,28.0,7.8,14311,Queenstown,0,1,Solo,Adult,Common_person,1
+3,Miss,Mary,Kelly,0,0,Female,28.0,7.8,14312,Queenstown,0,1,Solo,Adult,Common_person,1
+3,Miss,Annie,Jermyn,0,0,Female,28.0,7.8,14313,Queenstown,0,1,Solo,Adult,Common_person,1
+3,Mr,Eliezer,Gilinski,0,0,Male,22.0,8.0,14973,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Fang,Lang,0,0,Male,26.0,7.1,1601,Southampton,0,8,Friends,Adult,Common_person,1
+3,Mr,Choong,Foo,0,0,Male,28.0,7.1,1601,Southampton,0,8,Friends,Adult,Common_person,1
+3,Mr,Ling,Hee,0,0,Male,28.0,7.1,1601,Southampton,0,8,Friends,Adult,Common_person,1
+3,Mr,Ali,Lam,0,0,Male,28.0,7.1,1601,Southampton,0,8,Friends,Adult,Common_person,1
+3,Mr,Len,Lam,0,0,Male,28.0,7.1,1601,Southampton,0,8,Friends,Adult,Common_person,0
+3,Mr,Lee,Ling,0,0,Male,28.0,7.1,1601,Southampton,0,8,Friends,Adult,Common_person,0
+3,Mr,Lee,Bing,0,0,Male,32.0,7.1,1601,Southampton,0,8,Friends,Adult,Common_person,1
+3,Mr,Chang,Chip,0,0,Male,32.0,7.1,1601,Southampton,0,8,Friends,Adult,Common_person,1
+1,Master,Robert Douglas,Spedden,0,2,Male,6.0,26.9,16966,Cherbourge,2,5,Family,Child,Royals,1
+1,Miss,Helen Alice,Wilson,0,0,Female,31.0,26.9,16966,Cherbourge,0,5,Friends,Adult,Common_person,1
+1,Mrs,Frederic Oakley (Margaretta Corning Stone),Spedden,1,1,Female,40.0,26.9,16966,Cherbourge,2,5,Family,Adult,Common_person,1
+1,Miss,Elizabeth Margaret,Burns,0,0,Female,41.0,26.9,16966,Cherbourge,0,5,Friends,Adult,Common_person,1
+1,Mr,Frederic Oakley,Spedden,1,1,Male,45.0,26.9,16966,Cherbourge,2,5,Family,Adult,Common_person,1
+1,Mr,Walter James,Hawksford,0,0,Male,28.0,30.0,16988,Southampton,0,1,Solo,Adult,Common_person,1
+1,Mr,John Borland Jr,Thayer,0,2,Male,17.0,27.7,17421,Cherbourge,2,4,Family,Teen,Common_person,1
+1,Miss,Margaret,Fleming,0,0,Female,28.0,27.7,17421,Cherbourge,0,4,Friends,Adult,Common_person,1
+1,Mrs,John Borland (Marian Longstreth Morris),Thayer,1,1,Female,39.0,27.7,17421,Cherbourge,2,4,Family,Adult,Common_person,1
+1,Mr,John Borland,Thayer,1,1,Male,49.0,27.7,17421,Cherbourge,2,4,Family,Adult,Common_person,0
+1,Mrs,Samuel L (Edwiga Grabowska),Goldenberg,1,0,Female,28.0,44.6,17453,Cherbourge,1,2,Family,Adult,Common_person,1
+1,Mr,Samuel L,Goldenberg,1,0,Male,49.0,44.6,17453,Cherbourge,1,2,Family,Adult,Common_person,1
+1,Mr,Herbert Henry,Hilliard,0,0,Male,28.0,26.0,17463,Southampton,0,2,Friends,Adult,Common_person,0
+1,Mr,Timothy J,McCarthy,0,0,Male,54.0,26.0,17463,Southampton,0,2,Friends,Adult,Common_person,0
+1,Mrs,Frederick R (Marion),Kenyon,1,0,Female,28.0,26.0,17464,Southampton,1,2,Family,Adult,Common_person,1
+1,Mr,Frederick R,Kenyon,1,0,Male,41.0,26.0,17464,Southampton,1,2,Family,Adult,Common_person,0
+1,Dr,Alice (Farnham),Leader,0,0,Female,49.0,25.9,17465,Southampton,0,1,Solo,Adult,"['Dr', 'Rev']",1
+1,Mrs,Frederick Joel (Margaret Welles Barron),Swift,0,0,Female,48.0,25.9,17466,Southampton,0,1,Solo,Adult,Common_person,1
+1,Mrs,Albert Adrian (Vera Gillespie),Dick,1,0,Female,17.0,28.5,17474,Southampton,1,2,Family,Teen,Common_person,1
+1,Mr,Albert Adrian,Dick,1,0,Male,31.0,28.5,17474,Southampton,1,2,Family,Adult,Common_person,1
+1,Mr,"Erik Gustaf (""Mr Edward Lingrey"")",Lindeberg-Lind,0,0,Male,42.0,26.6,17475,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mr,James Clinch,Smith,0,0,Male,56.0,30.7,17764,Cherbourge,0,1,Solo,Adult,Common_person,0
+1,Mr,Isaac Gerald,Frauenthal,1,0,Male,43.0,27.7,17765,Cherbourge,1,1,Solo,Adult,Common_person,1
+1,Mrs,Henry Arthur Jr (Eleanor Genevieve Fosdick),Cassebeer,0,0,Female,28.0,27.7,17770,Cherbourge,0,1,Solo,Adult,Common_person,1
+1,Miss,"Ellen ""Nellie""",Barber,0,0,Female,26.0,26.3,19877,Southampton,0,3,Friends,Adult,Common_person,1
+1,Mr,Tyrell William,Cavendish,1,0,Male,36.0,26.3,19877,Southampton,1,3,Family,Adult,Common_person,0
+1,Mrs,Tyrell William (Julia Florence Siegel),Cavendish,1,0,Female,76.0,26.3,19877,Southampton,1,3,Family,Senior,Common_person,1
+1,Mr,Howard Brown,Case,0,0,Male,49.0,26.0,19924,Southampton,0,1,Solo,Adult,Common_person,0
+1,Miss,Daisy E,Minahan,1,0,Female,33.0,30.0,19928,Queenstown,1,3,Family,Adult,Common_person,1
+1,Mrs,William Edward (Lillian E Thorpe),Minahan,1,0,Female,37.0,30.0,19928,Queenstown,1,3,Family,Adult,Common_person,1
+1,Dr,William Edward,Minahan,2,0,Male,44.0,30.0,19928,Queenstown,2,3,Family,Adult,"['Dr', 'Rev']",0
+1,Mrs,Frederick Maxfield (Jane Anne Forby),Hoyt,1,0,Female,35.0,45.0,19943,Southampton,1,2,Family,Adult,Common_person,1
+1,Mr,Frederick Maxfield,Hoyt,1,0,Male,38.0,45.0,19943,Southampton,1,2,Family,Adult,Common_person,1
+1,Mr,Hugh,Woolner,0,0,Male,28.0,35.5,19947,Southampton,0,1,Solo,Adult,Common_person,1
+1,Mr,Charles Alexander,Fortune,3,2,Male,19.0,43.8,19950,Southampton,5,6,Family,Teen,Common_person,0
+1,Miss,Mabel Helen,Fortune,3,2,Female,23.0,43.8,19950,Southampton,5,6,Family,Teen,Common_person,1
+1,Miss,Alice Elizabeth,Fortune,3,2,Female,24.0,43.8,19950,Southampton,5,6,Family,Teen,Common_person,1
+1,Miss,Ethel Flora,Fortune,3,2,Female,28.0,43.8,19950,Southampton,5,6,Family,Adult,Common_person,1
+1,Mrs,Mark (Mary McDougald),Fortune,1,4,Female,60.0,43.8,19950,Southampton,5,6,Family,Senior,Common_person,1
+1,Mr,Mark,Fortune,1,4,Male,64.0,43.8,19950,Southampton,5,6,Family,Senior,Common_person,0
+1,Mr,Harry,Anderson,0,0,Male,48.0,26.6,19952,Southampton,0,1,Solo,Adult,Common_person,1
+1,Jonkheer,John George,Reuchlin,0,0,Male,38.0,0.0,19972,Southampton,0,1,Solo,Adult,"['Dr', 'Rev']",0
+1,Mr,Adolphe,Saalfeld,0,0,Male,28.0,30.5,19988,Southampton,0,1,Solo,Adult,Common_person,1
+1,Mrs,Elmer Zebley (Juliet Cummins Wright),Taylor,1,0,Female,28.0,26.0,19996,Southampton,1,2,Family,Adult,Common_person,1
+1,Mr,Elmer Zebley,Taylor,1,0,Male,48.0,26.0,19996,Southampton,1,2,Family,Adult,Common_person,1
+2,Mrs,Charles V (Ada Maria Winfield),Clarke,1,0,Female,28.0,13.0,2003,Southampton,1,2,Family,Adult,Common_person,1
+2,Mr,Charles Valentine,Clarke,1,0,Male,29.0,13.0,2003,Southampton,1,2,Family,Adult,Common_person,0
+2,Mr,Solomon,Bowenur,0,0,Male,42.0,13.0,211535,Southampton,0,1,Solo,Adult,Common_person,0
+2,Rev,Juozas,Montvila,0,0,Male,27.0,13.0,211536,Southampton,0,1,Solo,Adult,"['Dr', 'Rev']",0
+1,Mrs,John Pillsbury (Nelle Stevenson),Snyder,1,0,Female,23.0,41.2,21228,Southampton,1,2,Family,Teen,Common_person,1
+1,Mr,John Pillsbury,Snyder,1,0,Male,24.0,41.2,21228,Southampton,1,2,Family,Teen,Common_person,1
+3,Mr,Thomas Henry,Conlon,0,0,Male,31.0,7.7,21332,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Mr,George Henry,Green,0,0,Male,51.0,8.0,21440,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,Robert Douglas,Norman,0,0,Male,28.0,13.5,218629,Southampton,0,1,Solo,Adult,Common_person,0
+2,Rev,Charles Leonard,Kirkland,0,0,Male,57.0,12.4,219533,Queenstown,0,1,Solo,Adult,"['Dr', 'Rev']",0
+2,Mr,James H,Bracken,0,0,Male,27.0,13.0,220367,Southampton,0,1,Solo,Adult,Common_person,0
+2,Miss,Marion,Wright,0,0,Female,26.0,13.5,220844,Southampton,0,1,Solo,Adult,Common_person,1
+2,Mr,George Frederick,Sweet,0,0,Male,14.0,13.0,220845,Southampton,0,5,Friends,Child,Common_person,0
+2,Miss,Alice,Herman,1,2,Female,24.0,13.0,220845,Southampton,3,5,Family,Teen,Common_person,1
+2,Miss,Kate,Herman,1,2,Female,24.0,13.0,220845,Southampton,3,5,Family,Teen,Common_person,1
+2,Mrs,Samuel (Jane Laver),Herman,1,2,Female,48.0,13.0,220845,Southampton,3,5,Family,Adult,Common_person,1
+2,Mr,Samuel,Herman,1,2,Male,49.0,13.0,220845,Southampton,3,5,Family,Adult,Common_person,0
+3,Mr,Owen George,Allum,0,0,Male,18.0,8.3,2223,Southampton,0,1,Solo,Teen,Common_person,0
+2,Mrs,"Florence ""Fannie""",Kelly,0,0,Female,45.0,13.5,223596,Southampton,0,1,Solo,Adult,Common_person,1
+2,Miss,Nora A,Keane,0,0,Female,28.0,12.4,226593,Queenstown,0,1,Solo,Adult,Common_person,1
+2,Mr,William A,Angle,1,0,Male,34.0,13.0,226875,Southampton,1,2,Family,Adult,Common_person,0
+2,Mrs,"William A (Florence ""Mary"" Agnes Hughes)",Angle,1,0,Female,36.0,13.0,226875,Southampton,1,2,Family,Adult,Common_person,1
+2,Mr,Leopold,Weisz,1,0,Male,27.0,13.0,228414,Southampton,1,2,Family,Adult,Common_person,0
+2,Mrs,Leopold (Mathilde Francoise Pede),Weisz,1,0,Female,29.0,13.0,228414,Southampton,1,2,Family,Adult,Common_person,1
+2,Mr,Stanley Hubert,Fox,0,0,Male,36.0,13.0,229236,Southampton,0,1,Solo,Adult,Common_person,0
+2,Master,Edmond Roger,Navratil,1,1,Male,2.0,8.7,230080,Southampton,2,3,Family,Infant,Royals,1
+2,Master,Michel M,Navratil,1,1,Male,3.0,8.7,230080,Southampton,2,3,Family,Child,Royals,1
+2,Mr,"Michel (""Louis M Hoffman"")",Navratil,0,2,Male,36.5,8.7,230080,Southampton,2,3,Family,Adult,Common_person,0
+2,Master,Richard F,Becker,2,1,Male,1.0,9.8,230136,Southampton,3,4,Family,Infant,Royals,1
+2,Miss,Marion Louise,Becker,2,1,Female,4.0,9.8,230136,Southampton,3,4,Family,Child,Common_person,1
+2,Miss,Ruth Elizabeth,Becker,2,1,Female,12.0,9.8,230136,Southampton,3,4,Family,Child,Common_person,1
+2,Mrs,Allen Oliver (Nellie E Baumgardner),Becker,0,3,Female,36.0,9.8,230136,Southampton,3,4,Family,Adult,Common_person,1
+2,Mrs,William (Imanita Parrish Hall),Shelley,0,1,Female,25.0,13.0,230433,Southampton,1,2,Family,Teen,Common_person,1
+2,Mrs,(Lutie Davis),Parrish,0,1,Female,50.0,13.0,230433,Southampton,1,2,Family,Adult,Common_person,1
+2,Ms,Encarnacion,Reynaldo,0,0,Female,28.0,13.0,230434,Southampton,0,1,Solo,Adult,Common_person,1
+2,Miss,Elsie,Doling,0,1,Female,18.0,11.5,231919,Southampton,1,2,Family,Teen,Common_person,1
+2,Mrs,John T (Ada Julia Bone),Doling,0,1,Female,34.0,11.5,231919,Southampton,1,2,Family,Adult,Common_person,1
+2,Mr,Edgardo Samuel,Andrew,0,0,Male,18.0,11.5,231945,Southampton,0,1,Solo,Teen,Common_person,0
+2,Mr,James Matthew,McCrie,0,0,Male,30.0,13.0,233478,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,Moses Aaron,Troupiansky,0,0,Male,23.0,13.0,233639,Southampton,0,1,Solo,Teen,Common_person,0
+2,Mr,Daniel,Keane,0,0,Male,35.0,12.4,233734,Queenstown,0,1,Solo,Adult,Common_person,0
+2,Mr,John William,Gill,0,0,Male,24.0,13.0,233866,Southampton,0,1,Solo,Teen,Common_person,0
+2,Mr,Jacob Christian,Milling,0,0,Male,48.0,13.0,234360,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mrs,(Rosa),Pinsky,0,0,Female,32.0,13.0,234604,Southampton,0,1,Solo,Adult,Common_person,1
+2,Mr,Reginald Fenton,Butler,0,0,Male,25.0,13.0,234686,Southampton,0,1,Solo,Teen,Common_person,0
+2,Miss,Hilda Mary,Slayter,0,0,Female,30.0,12.4,234818,Queenstown,0,1,Solo,Adult,Common_person,1
+2,Mr,John,Lingane,0,0,Male,61.0,12.4,235509,Queenstown,0,1,Solo,Senior,Common_person,0
+2,Mr,Arne Jonas,Fahlstrom,0,0,Male,18.0,13.0,236171,Southampton,0,1,Solo,Teen,Common_person,0
+2,Mrs,(Karolina),Bystrom,0,0,Female,42.0,13.0,236852,Southampton,0,1,Solo,Adult,Common_person,1
+2,Miss,Dagmar Jenny Ingeborg,Bryhl,1,0,Female,20.0,13.0,236853,Southampton,1,2,Family,Teen,Common_person,1
+2,Mr,Kurt Arnold Gottfrid,Bryhl,1,0,Male,25.0,13.0,236853,Southampton,1,2,Family,Teen,Common_person,0
+2,Mr,Ingvar,Enander,0,0,Male,21.0,13.0,236854,Southampton,0,1,Solo,Teen,Common_person,0
+2,Mr,Arthur Gordon,McCrae,0,0,Male,32.0,13.5,237216,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mrs,Walter H (Irene Colvin),Corbett,0,0,Female,30.0,13.0,237249,Southampton,0,1,Solo,Adult,Common_person,0
+2,Rev,Joseph Maria,Peruschitz,0,0,Male,41.0,13.0,237393,Southampton,0,1,Solo,Adult,"['Dr', 'Rev']",0
+2,Mr,Ernst Adolf,Sjostedt,0,0,Male,59.0,13.5,237442,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,John Denzil,Jarvis,0,0,Male,47.0,15.0,237565,Southampton,0,1,Solo,Adult,Common_person,0
+2,Miss,Mary,Davis,0,0,Female,28.0,13.0,237668,Southampton,0,1,Solo,Adult,Common_person,1
+2,Mr,William Hull,Botsford,0,0,Male,26.0,13.0,237670,Southampton,0,1,Solo,Adult,Common_person,0
+2,Miss,Annie Clemmer,Funk,0,0,Female,38.0,13.0,237671,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,Samuel Ward,Stanton,0,0,Male,41.0,15.0,237734,Cherbourge,0,1,Solo,Adult,Common_person,0
+2,Mr,Noel,Malachard,0,0,Male,28.0,15.0,237735,Cherbourge,0,1,Solo,Adult,Common_person,0
+2,Mrs,Nicholas (Adele Achem),Nasser,1,0,Female,14.0,15.0,237736,Cherbourge,1,2,Family,Child,Common_person,1
+2,Mr,Nicholas,Nasser,1,0,Male,32.5,15.0,237736,Cherbourge,1,2,Family,Adult,Common_person,0
+2,Miss,Julie Rachel,Christy,1,1,Female,25.0,15.0,237789,Southampton,2,2,Family,Teen,Common_person,1
+2,Mrs,(Alice Frances),Christy,0,2,Female,45.0,15.0,237789,Southampton,2,2,Family,Adult,Common_person,1
+2,Mr,Masabumi,Hosono,0,0,Male,42.0,13.0,237798,Southampton,0,1,Solo,Adult,Common_person,1
+2,Mr,Frank Hubert,Maybery,0,0,Male,40.0,16.0,239059,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,William,Campbell,0,0,Male,28.0,0.0,239853,Southampton,0,3,Friends,Adult,Common_person,0
+2,Mr,Alfred Fleming,Cunningham,0,0,Male,28.0,0.0,239853,Southampton,0,3,Friends,Adult,Common_person,0
+2,Mr,"Francis ""Frank""",Parkes,0,0,Male,28.0,0.0,239853,Southampton,0,3,Friends,Adult,Common_person,0
+2,Mr,"Anthony Wood ""Archie""",Frost,0,0,Male,28.0,0.0,239854,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,Robert J,Knight,0,0,Male,28.0,0.0,239855,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,Ennis Hastings,Watson,0,0,Male,28.0,0.0,239856,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,Alfred,Gaskell,0,0,Male,16.0,13.0,239865,Southampton,0,2,Friends,Child,Common_person,0
+2,Mr,Joseph J,Fynney,0,0,Male,35.0,13.0,239865,Southampton,0,2,Friends,Adult,Common_person,0
+2,Mr,John Joseph,Lamb,0,0,Male,28.0,10.7,240261,Queenstown,0,1,Solo,Adult,Common_person,0
+2,Mr,Thomas Francis,Myles,0,0,Male,62.0,9.7,240276,Queenstown,0,1,Solo,Senior,Common_person,0
+2,Mrs,Benjamin (Ellen Truelove Arman),Howard,1,0,Female,60.0,13.0,24065,Southampton,1,2,Family,Senior,Common_person,0
+2,Mr,Benjamin,Howard,1,0,Male,63.0,13.0,24065,Southampton,1,2,Family,Senior,Common_person,0
+2,Mrs,William H (Jessie L),Trout,0,0,Female,28.0,12.6,240929,Southampton,0,1,Solo,Adult,Common_person,1
+1,Miss,Georgette Alexandra,Madill,0,1,Female,15.0,52.8,24160,Southampton,1,4,Family,Child,Common_person,1
+1,Miss,Elisabeth Walton,Allen,0,0,Female,29.0,52.8,24160,Southampton,0,4,Friends,Adult,Common_person,1
+1,Miss,Emilie,Kreuchen,0,0,Female,39.0,52.8,24160,Southampton,0,4,Friends,Adult,Common_person,1
+1,Mrs,Edward Scott (Elisabeth Walton McMillan),Robert,0,1,Female,43.0,52.8,24160,Southampton,1,4,Family,Adult,Common_person,1
+2,Mr,Samuel James Metcalfe,Hocking,0,0,Male,36.0,13.0,242963,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mrs,Sidney Samuel (Amy Frances Christy),Jacobsohn,2,1,Female,24.0,13.5,243847,Southampton,3,2,Family,Teen,Common_person,1
+2,Mr,Sidney Samuel,Jacobsohn,1,0,Male,42.0,13.5,243847,Southampton,1,2,Family,Adult,Common_person,0
+2,Miss,Ethel,Garside,0,0,Female,34.0,13.0,243880,Southampton,0,1,Solo,Adult,Common_person,1
+2,Mrs,Ernest Courtenay (Lilian Hughes),Carter,1,0,Female,44.0,13.0,244252,Southampton,1,2,Family,Adult,Common_person,0
+2,Rev,Ernest Courtenay,Carter,1,0,Male,54.0,13.0,244252,Southampton,1,2,Family,Adult,"['Dr', 'Rev']",0
+2,Mr,Charles,Wilhelms,0,0,Male,31.0,13.0,244270,Southampton,0,1,Solo,Adult,Common_person,1
+2,Dr,Alfred,Pain,0,0,Male,23.0,10.5,244278,Southampton,0,1,Solo,Teen,"['Dr', 'Rev']",0
+2,Rev,Thomas Roussel Davids,Byles,0,0,Male,42.0,13.0,244310,Southampton,0,1,Solo,Adult,"['Dr', 'Rev']",0
+2,Mr,John,Ashby,0,0,Male,57.0,13.0,244346,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,Percival James R,Sharp,0,0,Male,27.0,13.0,244358,Southampton,0,2,Friends,Adult,Common_person,0
+2,Mr,Henry James,Beauchamp,0,0,Male,28.0,13.0,244358,Southampton,0,2,Friends,Adult,Common_person,0
+2,Mr,Jose Joaquim,de Brito,0,0,Male,32.0,13.0,244360,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,Charles Frederick Waddington,Sedgwick,0,0,Male,25.0,13.0,244361,Southampton,0,1,Solo,Teen,Common_person,0
+2,Mrs,Sinai (Miriam Sternin),Kantor,1,0,Female,24.0,13.0,244367,Southampton,1,2,Family,Teen,Common_person,1
+2,Mr,Sinai,Kantor,1,0,Male,34.0,13.0,244367,Southampton,1,2,Family,Adult,Common_person,0
+2,Mr,Israel,Nesson,0,0,Male,26.0,13.0,244368,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,Charles Eugene,Williams,0,0,Male,28.0,13.0,244373,Southampton,0,1,Solo,Adult,Common_person,1
+2,Mr,August,Schmidt,0,0,Male,26.0,13.0,248659,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,Lawrence,Beesley,0,0,Male,34.0,13.0,248698,Southampton,0,1,Solo,Adult,Common_person,1
+2,Mrs,(Mary D Kingcome),Hewlett,0,0,Female,55.0,16.0,248706,Southampton,0,1,Solo,Adult,Common_person,1
+2,Mr,August,Meyer,0,0,Male,39.0,13.0,248723,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,Ralph,Giles,0,0,Male,24.0,13.5,248726,Southampton,0,1,Solo,Teen,Common_person,0
+2,Miss,"Annie Jessie ""Nina""",Harper,0,1,Female,6.0,11.0,248727,Southampton,1,3,Family,Child,Common_person,1
+2,Rev,John,Harper,0,1,Male,28.0,11.0,248727,Southampton,1,3,Family,Adult,"['Dr', 'Rev']",0
+2,Miss,Jessie Wills,Leitch,0,0,Female,28.0,11.0,248727,Southampton,0,3,Friends,Adult,Common_person,1
+2,Mr,Charles Henry,Chapman,0,0,Male,52.0,13.5,248731,Southampton,0,1,Solo,Adult,Common_person,0
+2,Miss,"Amelia ""Mildred""",Brown,0,0,Female,24.0,13.0,248733,Southampton,0,1,Solo,Teen,Common_person,1
+2,Mr,George,Swane,0,0,Male,18.5,13.0,248734,Southampton,0,1,Solo,Teen,Common_person,0
+2,Master,Alden Gates,Caldwell,0,2,Male,0.8,9.7,248738,Southampton,2,3,Family,Infant,Royals,1
+2,Mrs,Albert Francis (Sylvia Mae Harbaugh),Caldwell,1,1,Female,22.0,9.7,248738,Southampton,2,3,Family,Teen,Common_person,1
+2,Mr,Albert Francis,Caldwell,1,1,Male,26.0,9.7,248738,Southampton,2,3,Family,Adult,Common_person,1
+2,Mr,Erik Gustaf,Collander,0,0,Male,28.0,13.0,248740,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,Charles Augustus,Aldworth,0,0,Male,30.0,13.0,248744,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,William H,Harbeck,0,0,Male,44.0,13.0,248746,Southampton,0,1,Solo,Adult,Common_person,0
+2,Miss,"Henriette (""Mrs Harbeck"")",Yrois,0,0,Female,24.0,13.0,248747,Southampton,0,1,Solo,Teen,Common_person,0
+2,Mr,Henry Price,Hodges,0,0,Male,50.0,13.0,250643,Southampton,0,1,Solo,Adult,Common_person,0
+2,Miss,Madeleine Violet,Mellinger,0,1,Female,13.0,9.8,250644,Southampton,1,2,Family,Child,Common_person,1
+2,Mrs,(Elizabeth Anne Maidment),Mellinger,0,1,Female,41.0,9.8,250644,Southampton,1,2,Family,Adult,Common_person,1
+2,Mr,Hans Kristensen,Givard,0,0,Male,30.0,13.0,250646,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,Martin,Ponesell,0,0,Male,34.0,6.5,250647,Southampton,0,2,Friends,Adult,Common_person,0
+2,Mr,Samuel,Greenberg,0,0,Male,52.0,6.5,250647,Southampton,0,2,Friends,Adult,Common_person,0
+2,Miss,Anna,Sinkkonen,0,0,Female,30.0,13.0,250648,Southampton,0,1,Solo,Adult,Common_person,1
+2,Master,Viljo,Hamalainen,1,1,Male,0.7,7.2,250649,Southampton,2,2,Family,Infant,Royals,1
+2,Mrs,William (Anna),Hamalainen,0,2,Female,24.0,7.2,250649,Southampton,2,2,Family,Teen,Common_person,1
+2,Miss,Marta,Hiltunen,1,1,Female,18.0,13.0,250650,Southampton,2,1,Solo,Teen,Common_person,0
+2,Mrs,William (Anna Sylfven),Lahtinen,1,1,Female,26.0,13.0,250651,Southampton,2,2,Family,Adult,Common_person,0
+2,Rev,William,Lahtinen,1,1,Male,30.0,13.0,250651,Southampton,2,2,Family,Adult,"['Dr', 'Rev']",0
+2,Miss,Lyyli Karoliina,Silven,0,2,Female,18.0,13.0,250652,Southampton,2,1,Solo,Teen,Common_person,1
+2,Mr,Reginald,Hale,0,0,Male,30.0,13.0,250653,Southampton,0,1,Solo,Adult,Common_person,0
+2,Miss,"Kate Florence (""Mrs Kate Louise Phillips Marshall"")",Phillips,0,0,Female,19.0,13.0,250655,Southampton,0,2,Friends,Teen,Common_person,1
+2,Mr,"Henry Samuel (""Mr Henry Marshall"")",Morley,0,0,Male,39.0,13.0,250655,Southampton,0,2,Friends,Adult,Common_person,0
+1,Mr,Gilbert Milligan Jr,Tucker,0,0,Male,31.0,28.5,2543,Cherbourge,0,1,Solo,Adult,Common_person,1
+3,Mr,"Fahim (""Philip Zenni"")",Leeni,0,0,Male,22.0,7.2,2620,Cherbourge,0,1,Solo,Teen,Common_person,1
+3,Mr,Charles P,Thomas,1,0,Male,28.0,6.4,2621,Cherbourge,1,1,Solo,Adult,Common_person,0
+3,Master,Seman,Betros,0,0,Male,28.0,7.2,2622,Cherbourge,0,1,Solo,Adult,Royals,0
+3,Mr,Mohamed,Badt,0,0,Male,40.0,7.2,2623,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mr,Sarkis,Lahoud,0,0,Male,28.0,7.2,2624,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Master,Assad Alexander,Thomas,0,1,Male,0.4,4.2,2625,Cherbourge,1,2,Family,Infant,Royals,1
+3,Mrs,"Alexander (Thamine ""Thelma"")",Thomas,1,1,Female,16.0,4.2,2625,Cherbourge,2,2,Family,Child,Common_person,1
+3,Mrs,(Mantoura Boulos),Moussa,0,0,Female,28.0,7.2,2626,Cherbourge,0,1,Solo,Adult,Common_person,1
+3,Miss,Malake,Attalah,0,0,Female,17.0,7.2,2627,Cherbourge,0,2,Friends,Teen,Common_person,0
+3,Mr,Gerious,Yousseff,0,0,Male,28.0,7.2,2627,Cherbourge,0,2,Friends,Adult,Common_person,0
+3,Mr,Gerious,Youseff,0,0,Male,45.5,7.2,2628,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mr,Raihed,Razi,0,0,Male,28.0,7.2,2629,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mr,Farred Chehab,Emir,0,0,Male,28.0,7.2,2631,Cherbourge,0,1,Solo,Adult,Common_person,0
+2,Miss,Phyllis May,Quick,1,1,Female,2.0,8.7,26360,Southampton,2,3,Family,Infant,Common_person,1
+2,Miss,Winifred Vera,Quick,1,1,Female,8.0,8.7,26360,Southampton,2,3,Family,Child,Common_person,1
+2,Mrs,Frederick Charles (Jane Richards),Quick,0,2,Female,33.0,8.7,26360,Southampton,2,3,Family,Adult,Common_person,1
+3,Mr,Nakli,Toufik,0,0,Male,28.0,7.2,2641,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mr,Wazli,Yousif,0,0,Male,28.0,7.2,2647,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mr,Tannous,Betros,0,0,Male,20.0,4.0,2648,Cherbourge,0,1,Solo,Teen,Common_person,0
+3,Mrs,Fatima,Masselmani,0,0,Female,28.0,7.2,2649,Cherbourge,0,1,Solo,Adult,Common_person,1
+3,Master,Georges Youssef,Touma,1,1,Male,7.0,5.1,2650,Cherbourge,2,3,Family,Child,Royals,1
+3,Miss,Maria Youssef,Touma,1,1,Female,9.0,5.1,2650,Cherbourge,2,3,Family,Child,Common_person,1
+3,Mrs,Darwis (Hanne Youssef Razi),Touma,0,2,Female,29.0,5.1,2650,Cherbourge,2,3,Family,Adult,Common_person,1
+3,Master,Elias,Nicola-Yarred,1,0,Male,12.0,5.6,2651,Cherbourge,1,2,Family,Child,Royals,1
+3,Miss,Jamila,Nicola-Yarred,1,0,Female,14.0,5.6,2651,Cherbourge,1,2,Family,Child,Common_person,1
+3,Mr,Mustafa,Nasr,0,0,Male,28.0,7.2,2652,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Miss,"Maria (""Mary"")",Nakid,0,2,Female,1.0,5.2,2653,Cherbourge,2,3,Family,Infant,Common_person,1
+3,Mrs,"Said (Waika ""Mary"" Mowad)",Nakid,1,1,Female,19.0,5.2,2653,Cherbourge,2,3,Family,Teen,Common_person,1
+3,Mr,Sahid,Nakid,1,1,Male,20.0,5.2,2653,Cherbourge,2,3,Family,Teen,Common_person,1
+3,Mr,Neshan,Krekorian,0,0,Male,25.0,7.2,2654,Cherbourge,0,1,Solo,Teen,Common_person,1
+3,Mr,Sarkis,Mardirosian,0,0,Male,28.0,7.2,2655,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mr,Mapriededer,Zakarian,0,0,Male,26.5,7.2,2656,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mrs,Joseph (Sophie Halaut Easu),Abrahim,0,0,Female,18.0,7.2,2657,Cherbourge,0,1,Solo,Teen,Common_person,1
+3,Mr,David,Vartanian,0,0,Male,22.0,7.2,2658,Cherbourge,0,1,Solo,Teen,Common_person,1
+3,Mrs,Antoni (Selini Alexander),Yasbeck,1,0,Female,15.0,7.2,2659,Cherbourge,1,2,Family,Child,Common_person,1
+3,Mr,Antoni,Yasbeck,1,0,Male,27.0,7.2,2659,Cherbourge,1,2,Family,Adult,Common_person,0
+3,Mr,Betros,Khalil,1,0,Male,28.0,7.2,2660,Cherbourge,1,2,Family,Adult,Common_person,0
+3,Mrs,"Betros (Zahie ""Maria"" Elias)",Khalil,1,0,Female,28.0,7.2,2660,Cherbourge,1,2,Family,Adult,Common_person,0
+3,Master,Gerios,Moubarek,1,1,Male,28.0,5.1,2661,Cherbourge,2,3,Family,Adult,Royals,1
+3,Master,"Halim Gonios (""William George"")",Moubarek,1,1,Male,28.0,5.1,2661,Cherbourge,2,3,Family,Adult,Royals,1
+3,Mrs,"George (Omine ""Amenia"" Alexander)",Moubarek,0,2,Female,28.0,5.1,2661,Cherbourge,2,3,Family,Adult,Common_person,1
+3,Mr,Elias,Samaan,2,0,Male,28.0,7.2,2662,Cherbourge,2,3,Family,Adult,Common_person,0
+3,Mr,Hanna,Samaan,2,0,Male,28.0,7.2,2662,Cherbourge,2,3,Family,Adult,Common_person,0
+3,Mr,Youssef,Samaan,2,0,Male,28.0,7.2,2662,Cherbourge,2,3,Family,Adult,Common_person,0
+3,Mr,Hanna Assi,Barah,0,0,Male,20.0,7.2,2663,Cherbourge,0,1,Solo,Teen,Common_person,1
+3,Mr,Hanna,Boulos,0,0,Male,28.0,7.2,2664,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Miss,Hileni,Zabour,1,0,Female,14.5,7.2,2665,Cherbourge,1,2,Family,Child,Common_person,0
+3,Miss,Thamine,Zabour,1,0,Female,28.0,7.2,2665,Cherbourge,1,2,Family,Adult,Common_person,0
+3,Miss,Eugenie,Baclini,2,1,Female,0.8,4.8,2666,Cherbourge,3,4,Family,Infant,Common_person,1
+3,Miss,Helene Barbara,Baclini,2,1,Female,0.8,4.8,2666,Cherbourge,3,4,Family,Infant,Common_person,1
+3,Miss,Marie Catherine,Baclini,2,1,Female,5.0,4.8,2666,Cherbourge,3,4,Family,Child,Common_person,1
+3,Mrs,Solomon (Latifa Qurban),Baclini,0,3,Female,24.0,4.8,2666,Cherbourge,3,4,Family,Teen,Common_person,1
+3,Miss,"Adele Kiamie ""Jane""",Najib,0,0,Female,15.0,7.2,2667,Cherbourge,0,1,Solo,Child,Common_person,1
+3,Master,Michael J,Peter,1,1,Male,28.0,7.5,2668,Cherbourge,2,3,Family,Adult,Royals,1
+3,Miss,Anna,Peter,1,1,Female,28.0,7.5,2668,Cherbourge,2,3,Family,Adult,Common_person,1
+3,Mrs,Catherine (Catherine Rizk),Peter,0,2,Female,28.0,7.5,2668,Cherbourge,2,3,Family,Adult,Common_person,1
+3,Mr,Orsen,Sirayanian,0,0,Male,22.0,7.2,2669,Cherbourge,0,1,Solo,Teen,Common_person,0
+3,Mr,Ortin,Zakarian,0,0,Male,27.0,7.2,2670,Cherbourge,0,1,Solo,Adult,Common_person,0
+2,Mrs,Stephen (Annie Margaret Hill),Hold,1,0,Female,29.0,13.0,26707,Southampton,1,2,Family,Adult,Common_person,1
+2,Mr,Stephen,Hold,1,0,Male,44.0,13.0,26707,Southampton,1,2,Family,Adult,Common_person,0
+3,Mr,Amin,Saad,0,0,Male,28.0,7.2,2671,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mr,Khalil,Saad,0,0,Male,25.0,7.2,2672,Cherbourge,0,1,Solo,Teen,Common_person,0
+3,Mr,Assad,Torfa,0,0,Male,28.0,7.2,2673,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mr,Dibo,Elias,0,0,Male,28.0,7.2,2674,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mr,Joseph,Elias,0,2,Male,39.0,7.2,2675,Cherbourge,2,1,Solo,Adult,Common_person,0
+3,Mr,Jean Nassr,Saade,0,0,Male,28.0,7.2,2676,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mr,Hanna,Mamee,0,0,Male,28.0,7.2,2677,Cherbourge,0,1,Solo,Adult,Common_person,1
+3,Master,Akar,Boulos,1,1,Male,6.0,5.1,2678,Cherbourge,2,3,Family,Child,Royals,0
+3,Miss,Nourelain,Boulos,1,1,Female,9.0,5.1,2678,Cherbourge,2,3,Family,Child,Common_person,0
+3,Mrs,Joseph (Sultana),Boulos,0,2,Female,28.0,5.1,2678,Cherbourge,2,3,Family,Adult,Common_person,0
+3,Mr,Raffull,Baccos,0,0,Male,20.0,7.2,2679,Cherbourge,0,1,Solo,Teen,Common_person,0
+3,Mr,Demetrios,Chronopoulos,1,0,Male,18.0,7.2,2680,Cherbourge,1,2,Family,Teen,Common_person,0
+3,Mr,Apostolos,Chronopoulos,1,0,Male,26.0,7.2,2680,Cherbourge,1,2,Family,Adult,Common_person,0
+3,Mr,John,Thomas,0,0,Male,28.0,6.4,2681,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mr,"Vassilios (""Catavelas Vassilios"")",Katavelas,0,0,Male,18.5,7.2,2682,Cherbourge,0,1,Solo,Teen,Common_person,0
+3,Mr,Peter L,Lemberopolous,0,0,Male,34.5,6.4,2683,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mr,Tannous,Thomas,0,0,Male,28.0,7.2,2684,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mr,Yousseff,Ibrahim Shawah,0,0,Male,30.0,7.2,2685,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mr,Tannous,Doharr,0,0,Male,28.0,7.2,2686,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Miss,Banoura,Ayoub,0,0,Female,13.0,7.2,2687,Cherbourge,0,1,Solo,Child,Common_person,1
+3,Mrs,George Joseph (Shawneene Abi-Saab),Whabee,0,0,Female,38.0,7.2,2688,Cherbourge,0,1,Solo,Adult,Common_person,1
+3,Mr,Joseph,Caram,1,0,Male,28.0,7.2,2689,Cherbourge,1,2,Family,Adult,Common_person,0
+3,Mrs,Joseph (Maria Elias),Caram,1,0,Female,28.0,7.2,2689,Cherbourge,1,2,Family,Adult,Common_person,0
+3,Mr,Joseph Jr,Elias,1,1,Male,17.0,7.2,2690,Cherbourge,2,1,Solo,Teen,Common_person,0
+3,Miss,Saiide,Barbara,0,1,Female,18.0,7.2,2691,Cherbourge,1,2,Family,Teen,Common_person,0
+3,Mrs,(Catherine David),Barbara,0,1,Female,45.0,7.2,2691,Cherbourge,1,2,Family,Adult,Common_person,0
+3,Mr,Gerios,Assaf,0,0,Male,21.0,7.2,2692,Cherbourge,0,1,Solo,Teen,Common_person,0
+3,Mr,Mansour,Hanna,0,0,Male,23.5,7.2,2693,Cherbourge,0,1,Solo,Teen,Common_person,0
+3,Mr,Sleiman,Attalah,0,0,Male,30.0,7.2,2694,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mr,Tannous,Elias,1,1,Male,15.0,7.2,2695,Cherbourge,2,1,Solo,Child,Common_person,0
+3,Mrs,"Mariana (""Miriam"")",Assaf Khalil,0,0,Female,45.0,7.2,2696,Cherbourge,0,1,Solo,Adult,Common_person,1
+3,Mr,Mansouer,Novel,0,0,Male,28.5,7.2,2697,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mr,Shedid,Daher,0,0,Male,22.5,7.2,2698,Cherbourge,0,1,Solo,Teen,Common_person,0
+3,Mr,Houssein G N,Hassan,0,0,Male,11.0,9.4,2699,Cherbourge,0,2,Friends,Child,Common_person,0
+3,Mr,Nassef Cassem,Albimona,0,0,Male,26.0,9.4,2699,Cherbourge,0,2,Friends,Adult,Common_person,1
+3,Mr,Fared,Kassem,0,0,Male,28.0,7.2,2700,Cherbourge,0,1,Solo,Adult,Common_person,0
+1,Mr,Algernon Henry Wilson,Barkworth,0,0,Male,80.0,30.0,27042,Southampton,0,1,Solo,Senior,Common_person,1
+2,Miss,Susan,Webber,0,0,Female,32.5,13.0,27267,Southampton,0,1,Solo,Adult,Common_person,1
+2,Miss,Kate,Buss,0,0,Female,36.0,13.0,27849,Southampton,0,1,Solo,Adult,Common_person,1
+2,Mr,Reginald Harry,Rogers,0,0,Male,19.0,10.5,28004,Southampton,0,1,Solo,Teen,Common_person,0
+2,Mr,Sidney C Stuart,Collett,0,0,Male,24.0,10.5,28034,Southampton,0,1,Solo,Teen,Common_person,1
+2,Mr,Edgar,Giles,1,0,Male,21.0,11.5,28133,Southampton,1,1,Solo,Teen,Common_person,0
+2,Mr,Frederick Edward,Giles,1,0,Male,21.0,11.5,28134,Southampton,1,1,Solo,Teen,Common_person,0
+2,Mr,Richard James,Slemen,0,0,Male,35.0,10.5,28206,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,Richard,Otter,0,0,Male,39.0,13.0,28213,Southampton,0,1,Solo,Adult,Common_person,0
+2,Master,Marshall Brines,Drew,0,2,Male,8.0,10.8,28220,Southampton,2,3,Family,Child,Royals,1
+2,Mrs,James Vivian (Lulu Thorne Christian),Drew,1,1,Female,34.0,10.8,28220,Southampton,2,3,Family,Adult,Common_person,1
+2,Mr,James Vivian,Drew,1,1,Male,42.0,10.8,28220,Southampton,2,3,Family,Adult,Common_person,0
+2,Mr,James,Veal,0,0,Male,40.0,13.0,28221,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,William John,Matthews,0,0,Male,30.0,13.0,28228,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,Peter David,McKane,0,0,Male,46.0,13.0,28403,Southampton,0,2,Friends,Adult,Common_person,0
+2,Mr,William James,Downton,0,0,Male,54.0,13.0,28403,Southampton,0,2,Friends,Adult,Common_person,0
+2,Miss,Lilian W,Bentham,0,0,Female,19.0,13.0,28404,Southampton,0,1,Solo,Teen,Common_person,1
+2,Mr,William,Carbines,0,0,Male,19.0,13.0,28424,Southampton,0,1,Solo,Teen,Common_person,0
+2,Mr,William John,Berriman,0,0,Male,23.0,13.0,28425,Southampton,0,1,Solo,Teen,Common_person,0
+2,Mrs,(Ada E Hall),Ball,0,0,Female,36.0,13.0,28551,Southampton,0,1,Solo,Adult,Common_person,1
+2,Mr,Shadrach,Gale,1,0,Male,34.0,10.5,28664,Southampton,1,2,Family,Adult,Common_person,0
+2,Mr,Harry,Gale,1,0,Male,38.0,10.5,28664,Southampton,1,2,Family,Adult,Common_person,0
+2,Mr,Frederick William,Pengelly,0,0,Male,19.0,10.5,28665,Southampton,0,1,Solo,Teen,Common_person,0
+2,Mr,William Jeffery,Ware,1,0,Male,23.0,10.5,28666,Southampton,1,1,Solo,Teen,Common_person,0
+2,Dr,Ernest,Moraweck,0,0,Male,54.0,14.0,29011,Southampton,0,1,Solo,Adult,"['Dr', 'Rev']",0
+2,Mrs,Edward (Ethel Clarke),Beane,1,0,Female,19.0,13.0,2908,Southampton,1,2,Family,Teen,Common_person,1
+2,Mr,Edward,Beane,1,0,Male,32.0,13.0,2908,Southampton,1,2,Family,Adult,Common_person,1
+2,Master,Ralph Lester,Wells,1,1,Male,2.0,7.7,29103,Southampton,2,3,Family,Infant,Royals,1
+2,Miss,Joan,Wells,1,1,Female,4.0,7.7,29103,Southampton,2,3,Family,Child,Common_person,1
+2,Mrs,"Arthur Henry (""Addie"" Dart Trevaskis)",Wells,0,2,Female,29.0,7.7,29103,Southampton,2,3,Family,Adult,Common_person,1
+2,Mr,Richard George,Hocking,2,1,Male,23.0,11.5,29104,Southampton,3,1,Solo,Teen,Common_person,0
+2,Miss,"Ellen ""Nellie""",Hocking,2,1,Female,20.0,11.5,29105,Southampton,3,2,Family,Teen,Common_person,1
+2,Mrs,Elizabeth (Eliza Needs),Hocking,1,3,Female,54.0,11.5,29105,Southampton,4,2,Family,Adult,Common_person,1
+2,Master,George Sibley,Richards,1,1,Male,0.8,6.3,29106,Southampton,2,3,Family,Infant,Royals,1
+2,Master,William Rowe,Richards,1,1,Male,3.0,6.3,29106,Southampton,2,3,Family,Child,Royals,1
+2,Mrs,Sidney (Emily Hocking),Richards,2,3,Female,24.0,6.3,29106,Southampton,5,3,Family,Teen,Common_person,1
+2,Mr,"Henry ""Harry""",Cotterill,0,0,Male,21.0,11.5,29107,Southampton,0,1,Solo,Teen,Common_person,0
+2,Mr,Percy Andrew,Bailey,0,0,Male,18.0,11.5,29108,Southampton,0,1,Solo,Teen,Common_person,0
+2,Mrs,Lizzie (Elizabeth Anne Wilkinson),Faunthorpe,1,0,Female,29.0,13.0,2926,Southampton,1,2,Family,Adult,Common_person,1
+2,Mr,Harry,Faunthorpe,1,0,Male,40.0,13.0,2926,Southampton,1,2,Family,Adult,Common_person,0
+2,Miss,Edith Eileen,Brown,0,2,Female,15.0,13.0,29750,Southampton,2,3,Family,Child,Common_person,1
+2,Mrs,Thomas William Solomon (Elizabeth Catherine Ford),Brown,1,1,Female,40.0,13.0,29750,Southampton,2,3,Family,Adult,Common_person,1
+2,Mr,Thomas William Solomon,Brown,1,1,Male,60.0,13.0,29750,Southampton,2,3,Family,Senior,Common_person,0
+2,Mr,George Floyd,Eitemiller,0,0,Male,23.0,13.0,29751,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Jakob Alfred,Johanson,0,0,Male,34.0,6.5,3101264,Southampton,0,1,Solo,Adult,Common_person,0
+3,Miss,Anna Sofia,Sjoblom,0,0,Female,18.0,7.5,3101265,Southampton,0,1,Solo,Teen,Common_person,1
+3,Mr,Karl Johan,Wiklund,1,0,Male,21.0,6.5,3101266,Southampton,1,1,Solo,Teen,Common_person,0
+3,Mr,Jakob Alfred,Wiklund,1,0,Male,18.0,6.5,3101267,Southampton,1,1,Solo,Teen,Common_person,0
+3,Mr,Anders Vilhelm,Gustafsson,2,0,Male,37.0,7.9,3101276,Southampton,2,1,Solo,Adult,Common_person,0
+3,Mr,Johan Birger,Gustafsson,2,0,Male,28.0,7.9,3101277,Southampton,2,1,Solo,Adult,Common_person,0
+3,Mr,Karl Alfred,Backstrom,1,0,Male,32.0,7.9,3101278,Southampton,1,2,Family,Adult,Common_person,0
+3,Mrs,Karl Alfred (Maria Mathilda Gustafsson),Backstrom,3,0,Female,33.0,7.9,3101278,Southampton,3,2,Family,Adult,Common_person,1
+3,Miss,Erna Alexandra,Andersson,4,2,Female,17.0,7.9,3101281,Southampton,6,1,Solo,Teen,Common_person,1
+3,Master,Eino Viljami,Panula,4,1,Male,1.0,5.7,3101295,Southampton,5,7,Family,Infant,Royals,0
+3,Master,Urho Abraham,Panula,4,1,Male,2.0,5.7,3101295,Southampton,5,7,Family,Infant,Royals,0
+3,Master,Juha Niilo,Panula,4,1,Male,7.0,5.7,3101295,Southampton,5,7,Family,Child,Royals,0
+3,Mr,Jaako Arnold,Panula,4,1,Male,14.0,5.7,3101295,Southampton,5,7,Family,Child,Common_person,0
+3,Mr,Ernesti Arvid,Panula,4,1,Male,16.0,5.7,3101295,Southampton,5,7,Family,Child,Common_person,0
+3,Miss,"Susanna Juhantytar ""Sanni""",Riihivouri,0,0,Female,22.0,5.7,3101295,Southampton,0,7,Friends,Teen,Common_person,0
+3,Mrs,Juha (Maria Emilia Ojala),Panula,0,5,Female,41.0,5.7,3101295,Southampton,5,7,Family,Adult,Common_person,0
+3,Mr,Johan Werner,Salonen,0,0,Male,39.0,7.9,3101296,Southampton,0,1,Solo,Adult,Common_person,0
+3,Miss,Manta Josefina,Nieminen,0,0,Female,29.0,7.9,3101297,Southampton,0,1,Solo,Adult,Common_person,0
+3,Miss,Hildur E,Hirvonen,0,1,Female,2.0,6.2,3101298,Southampton,1,2,Family,Infant,Common_person,1
+3,Mrs,Alexander (Helga E Lindqvist),Hirvonen,1,1,Female,22.0,6.2,3101298,Southampton,2,2,Family,Teen,Common_person,1
+2,Mrs,Peter Henry (Lillian Jefferys),Renouf,3,0,Female,30.0,10.5,31027,Southampton,3,2,Family,Adult,Common_person,1
+2,Mr,Peter Henry,Renouf,1,0,Male,34.0,10.5,31027,Southampton,1,2,Family,Adult,Common_person,0
+2,Mr,Lawrence,Gavey,0,0,Male,26.0,10.5,31028,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Albert Johan,Moss,0,0,Male,28.0,7.8,312991,Southampton,0,1,Solo,Adult,Common_person,1
+3,Mr,Hans Martin Monsen,Birkeland,0,0,Male,21.0,7.8,312992,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Knud Paust,Rommetvedt,0,0,Male,28.0,7.8,312993,Southampton,0,1,Solo,Adult,Common_person,0
+2,Miss,Marion Elsie,Smith,0,0,Female,40.0,13.0,31418,Southampton,0,1,Solo,Adult,Common_person,1
+3,Mr,Mile,Smiljanic,0,0,Male,28.0,8.7,315037,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Leo,Zimmerman,0,0,Male,29.0,7.9,315082,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Ivan,Strilic,0,0,Male,27.0,8.7,315083,Southampton,0,1,Solo,Adult,Common_person,0
+3,Miss,Marija,Cacic,0,0,Female,30.0,8.7,315084,Southampton,0,1,Solo,Adult,Common_person,0
+3,Miss,Jelka,Oreskovic,0,0,Female,23.0,8.7,315085,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Petar,Calic,0,0,Male,17.0,8.7,315086,Southampton,0,1,Solo,Teen,Common_person,0
+3,Miss,Manda,Cacic,0,0,Female,21.0,8.7,315087,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Jovan,Dimic,0,0,Male,42.0,8.7,315088,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Luka,Cacic,0,0,Male,38.0,8.7,315089,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Jeso,Culumovic,0,0,Male,17.0,8.7,315090,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Jego Grga,Cacic,0,0,Male,18.0,8.7,315091,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Tome,Pokrnic,0,0,Male,24.0,8.7,315092,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Jovo,Calic,0,0,Male,17.0,8.7,315093,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Luka,Oreskovic,0,0,Male,20.0,8.7,315094,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Mate,Pokrnic,0,0,Male,17.0,8.7,315095,Southampton,0,1,Solo,Teen,Common_person,0
+3,Miss,Marija,Oreskovic,0,0,Female,20.0,8.7,315096,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Jakob,Pasic,0,0,Male,21.0,8.7,315097,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Nikola,Lulic,0,0,Male,27.0,8.7,315098,Southampton,0,1,Solo,Adult,Common_person,1
+3,Mr,Vincenz,Kink,2,0,Male,26.0,8.7,315151,Southampton,2,1,Solo,Adult,Common_person,0
+3,Miss,Maria,Kink,2,0,Female,22.0,8.7,315152,Southampton,2,1,Solo,Teen,Common_person,0
+3,Miss,Luise Gretchen,Kink-Heilmann,0,2,Female,4.0,7.3,315153,Southampton,2,3,Family,Child,Common_person,1
+3,Mrs,Anton (Luise Heilmann),Kink-Heilmann,1,1,Female,26.0,7.3,315153,Southampton,2,3,Family,Adult,Common_person,1
+3,Mr,Anton,Kink-Heilmann,3,1,Male,29.0,7.3,315153,Southampton,4,3,Family,Adult,Common_person,1
+3,Mr,Albert,Wirz,0,0,Male,27.0,8.7,315154,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Alexander Morrison,Thomson,0,0,Male,28.0,8.0,32302,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Arthur,Keefe,0,0,Male,28.0,7.2,323592,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,William Thomas,Beavan,0,0,Male,19.0,8.0,323951,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,David John,Barton,0,0,Male,22.0,8.0,324669,Southampton,0,1,Solo,Teen,Common_person,0
+3,Miss,Katherine,Buckley,0,0,Female,18.5,7.3,329944,Queenstown,0,1,Solo,Teen,Common_person,0
+3,Miss,Julia,Barry,0,0,Female,27.0,7.9,330844,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Mr,James,Moran,0,0,Male,28.0,8.5,330877,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Miss,Bridget Mary,O'Sullivan,0,0,Female,28.0,7.6,330909,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Mr,Joseph,Foley,0,0,Male,26.0,7.9,330910,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Mr,James,Kelly,0,0,Male,34.5,7.8,330911,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Miss,"Hanora ""Norah""",O'Leary,0,0,Female,28.0,7.8,330919,Queenstown,0,1,Solo,Adult,Common_person,1
+3,Mr,Daniel,Buckley,0,0,Male,21.0,7.8,330920,Queenstown,0,1,Solo,Teen,Common_person,1
+3,Miss,"Anna ""Annie""",McGowan,0,0,Female,15.0,8.0,330923,Queenstown,0,1,Solo,Child,Common_person,1
+3,Miss,Bridget Delia,Mahon,0,0,Female,28.0,7.9,330924,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Miss,Mary,McGovern,0,0,Female,28.0,7.9,330931,Queenstown,0,1,Solo,Adult,Common_person,1
+3,Miss,Brigdet Delia,McDermott,0,0,Female,28.0,7.8,330932,Queenstown,0,1,Solo,Adult,Common_person,1
+3,Miss,Katie,Peters,0,0,Female,28.0,8.1,330935,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Miss,Margaret Delia,Devaney,0,0,Female,19.0,7.9,330958,Queenstown,0,1,Solo,Teen,Common_person,1
+3,Miss,"Ellen ""Nellie""",O'Dwyer,0,0,Female,28.0,7.9,330959,Queenstown,0,1,Solo,Adult,Common_person,1
+3,Miss,Mary Delia,Burns,0,0,Female,18.0,7.9,330963,Queenstown,0,1,Solo,Teen,Common_person,0
+3,Miss,Ellen Natalia,Shine,0,0,Female,28.0,7.8,330968,Queenstown,0,1,Solo,Adult,Common_person,1
+3,Mr,Michael,Linehan,0,0,Male,28.0,7.9,330971,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Miss,Kate,Connolly,0,0,Female,30.0,7.6,330972,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Mr,Timothy,O'Brien,0,0,Male,28.0,7.8,330979,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Miss,"Helen Mary ""Ellie""",Mockler,0,0,Female,28.0,7.9,330980,Queenstown,0,1,Solo,Adult,Common_person,1
+3,Mr,Patrick D,O'Connell,0,0,Male,28.0,7.7,334912,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Miss,Bridget Delia,Bradley,0,0,Female,22.0,7.7,334914,Queenstown,0,1,Solo,Teen,Common_person,1
+3,Miss,"Johanna ""Hannah""",Riordan,0,0,Female,28.0,7.7,334915,Queenstown,0,1,Solo,Adult,Common_person,1
+3,Mr,Michael,Connaghton,0,0,Male,31.0,7.8,335097,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Miss,Julia,Smyth,0,0,Female,28.0,7.7,335432,Queenstown,0,1,Solo,Adult,Common_person,1
+3,Miss,Mary Agatha,Glynn,0,0,Female,28.0,7.8,335677,Queenstown,0,1,Solo,Adult,Common_person,1
+1,Master,Washington,Dodge,0,2,Male,4.0,27.3,33638,Southampton,2,3,Family,Child,Royals,1
+1,Dr,Washington,Dodge,1,1,Male,53.0,27.3,33638,Southampton,2,3,Family,Adult,"['Dr', 'Rev']",1
+1,Mrs,Washington (Ruth Vidaver),Dodge,1,1,Female,54.0,27.3,33638,Southampton,2,3,Family,Adult,Common_person,1
+3,Mr,Frank,Duane,0,0,Male,65.0,7.8,336439,Queenstown,0,1,Solo,Senior,Common_person,0
+3,Mr,"Aaron (""Abi Weller"")",Willer,0,0,Male,28.0,8.7,3410,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Uscher,Paulner,0,0,Male,28.0,8.7,3411,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mr,John,Adams,0,0,Male,26.0,8.0,341826,Southampton,0,1,Solo,Adult,Common_person,0
+2,Miss,"Edwina Celia ""Winnie""",Troutt,0,0,Female,27.0,10.5,34218,Southampton,0,1,Solo,Adult,Common_person,1
+3,Mr,Marius,Petersen,0,0,Male,24.0,8.0,342441,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Harold J,Reynolds,0,0,Male,21.0,8.0,342684,Southampton,0,1,Solo,Teen,Common_person,0
+3,Miss,Sarah A,Roth,0,0,Female,28.0,8.0,342712,Southampton,0,1,Solo,Adult,Common_person,1
+3,Mr,Frederick Charles,Sawyer,0,0,Male,24.5,8.0,342826,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mrs,Thomas (Annie Louise Rowley),Meek,0,0,Female,28.0,8.0,343095,Southampton,0,1,Solo,Adult,Common_person,0
+3,Miss,Anna Kristine,Salkjelsvik,0,0,Female,21.0,7.6,343120,Southampton,0,1,Solo,Teen,Common_person,1
+3,Mr,Ernest,Pearce,0,0,Male,28.0,7.0,343271,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Francesco,Celotti,0,0,Male,24.0,8.0,343275,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Emil,Christmann,0,0,Male,29.0,8.0,343276,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Johan Hansen,Nysveen,0,0,Male,61.0,6.2,345364,Southampton,0,1,Solo,Senior,Common_person,0
+3,Mr,Olaf,Pedersen,0,0,Male,28.0,7.8,345498,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Karl Albert,Midtsjo,0,0,Male,21.0,7.8,345501,Southampton,0,1,Solo,Teen,Common_person,1
+3,Mrs,Guillaume Joseph (Emma),de Messemaeker,1,0,Female,36.0,8.7,345572,Southampton,1,2,Family,Adult,Common_person,1
+3,Mr,Guillaume Joseph,de Messemaeker,1,0,Male,36.5,8.7,345572,Southampton,1,2,Family,Adult,Common_person,1
+3,Mr,Julius,Vander Planke,3,0,Male,31.0,9.0,345763,Southampton,3,2,Family,Adult,Common_person,0
+3,Mrs,Julius (Emelia Maria Vandemoortele),Vander Planke,1,0,Female,31.0,9.0,345763,Southampton,1,2,Family,Adult,Common_person,0
+3,Mr,Leo Edmondus,Vander Planke,2,0,Male,16.0,9.0,345764,Southampton,2,2,Family,Child,Common_person,0
+3,Miss,Augusta Maria,Vander Planke,2,0,Female,18.0,9.0,345764,Southampton,2,2,Family,Teen,Common_person,0
+3,Mr,Victor,Vander Cruyssen,0,0,Male,47.0,9.0,345765,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Achille,Waelens,0,0,Male,22.0,9.0,345767,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Julius,Sap,0,0,Male,25.0,9.5,345768,Southampton,0,1,Solo,Teen,Common_person,1
+3,Mr,Leon,Hampe,0,0,Male,20.0,9.5,345769,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Nestor Cyriel,Vande Walle,0,0,Male,28.0,9.5,345770,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Camille,Wittevrongel,0,0,Male,36.0,9.5,345771,Southampton,0,1,Solo,Adult,Common_person,0
+3,Miss,Catharina,Van Impe,0,2,Female,10.0,8.1,345773,Southampton,2,3,Family,Child,Common_person,0
+3,Mrs,Jean Baptiste (Rosalie Paula Govaert),Van Impe,1,1,Female,30.0,8.1,345773,Southampton,2,3,Family,Adult,Common_person,0
+3,Mr,Jean Baptiste,Van Impe,1,1,Male,36.0,8.1,345773,Southampton,2,3,Family,Adult,Common_person,0
+3,Mr,Theodore,de Mulder,0,0,Male,30.0,9.5,345774,Southampton,0,1,Solo,Adult,Common_person,1
+3,Mr,Linhart,Wenzel,0,0,Male,32.5,9.5,345775,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Philemon,van Melkebeke,0,0,Male,28.0,9.5,345777,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Alfons,de Pelsmaeker,0,0,Male,16.0,9.5,345778,Southampton,0,1,Solo,Child,Common_person,0
+3,Mr,Jan Baptist,Sheerlinck,0,0,Male,29.0,9.5,345779,Southampton,0,1,Solo,Adult,Common_person,1
+3,Mr,Johannes Joseph,Vande Velde,0,0,Male,33.0,9.5,345780,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Rene Aime,Lievens,0,0,Male,24.0,9.5,345781,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Leo Peter,Vanden Steen,0,0,Male,28.0,9.5,345783,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Lewis Richard,Braund,1,0,Male,29.0,7.0,3460,Southampton,1,1,Solo,Adult,Common_person,0
+3,Mr,Abraham,Hyman,0,0,Male,28.0,7.9,3470,Southampton,0,1,Solo,Adult,Common_person,1
+3,Miss,Telma Matilda,Strom,0,1,Female,2.0,5.2,347054,Southampton,1,2,Family,Infant,Common_person,0
+3,Mrs,Wilhelm (Elna Matilda Persson),Strom,1,1,Female,29.0,5.2,347054,Southampton,2,2,Family,Adult,Common_person,0
+3,Mr,Johan,Svensson,0,0,Male,74.0,7.8,347060,Southampton,0,1,Solo,Senior,Common_person,0
+3,Mr,Johan,Ekstrom,0,0,Male,45.0,7.0,347061,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Malkolm Joackim,Johnson,0,0,Male,33.0,7.8,347062,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Karl Johan,Johansson,0,0,Male,31.0,7.8,347063,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Carl/Charles Peter,Widegren,0,0,Male,51.0,7.8,347064,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Edvard A,Larsson-Rondberg,0,0,Male,22.0,7.8,347065,Southampton,0,1,Solo,Teen,Common_person,0
+3,Miss,Berta Olivia,Nilsson,0,0,Female,18.0,7.8,347066,Southampton,0,1,Solo,Teen,Common_person,1
+3,Mr,Bengt Edvin,Larsson,0,0,Male,29.0,7.8,347067,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,John Viktor,Bengtsson,0,0,Male,26.0,7.8,347068,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Karl Gideon,Gustafsson,0,0,Male,19.0,7.8,347069,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Oskar Leander,Johansson Palmquist,0,0,Male,26.0,7.8,347070,Southampton,0,1,Solo,Adult,Common_person,1
+3,Miss,Agda Thorilda Viktoria,Lindahl,0,0,Female,25.0,7.8,347071,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mrs,Adolf Fredrik (Anna Elisabeth Judith Andersson),Dyker,1,0,Female,22.0,7.0,347072,Southampton,1,2,Family,Teen,Common_person,1
+3,Mr,Adolf Fredrik,Dyker,1,0,Male,23.0,7.0,347072,Southampton,1,2,Family,Teen,Common_person,0
+3,Miss,Augusta Charlotta,Lindblom,0,0,Female,45.0,7.8,347073,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Hans Linus,Eklund,0,0,Male,16.0,7.8,347074,Southampton,0,1,Solo,Child,Common_person,0
+3,Mr,Johan Samuel,Andersson,0,0,Male,26.0,7.8,347075,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Johan Emil,Petterson,1,0,Male,25.0,7.8,347076,Southampton,1,1,Solo,Teen,Common_person,0
+3,Master,Edvin Rojj Felix,Asplund,4,2,Male,3.0,4.5,347077,Southampton,6,7,Family,Child,Royals,1
+3,Master,Carl Edgar,Asplund,4,2,Male,5.0,4.5,347077,Southampton,6,7,Family,Child,Royals,0
+3,Miss,Lillian Gertrud,Asplund,4,2,Female,5.0,4.5,347077,Southampton,6,7,Family,Child,Common_person,1
+3,Master,Clarence Gustaf Hugo,Asplund,4,2,Male,9.0,4.5,347077,Southampton,6,7,Family,Child,Royals,0
+3,Master,Filip Oscar,Asplund,4,2,Male,13.0,4.5,347077,Southampton,6,7,Family,Child,Royals,0
+3,Mrs,Carl Oscar (Selma Augusta Emilia Johansson),Asplund,1,5,Female,38.0,4.5,347077,Southampton,6,7,Family,Adult,Common_person,1
+3,Mr,Carl Oscar Vilhelm Gustafsson,Asplund,1,5,Male,40.0,4.5,347077,Southampton,6,7,Family,Adult,Common_person,0
+3,Mr,Pehr Fabian Oliver Malkolm,Myhrman,0,0,Male,18.0,7.8,347078,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Oscar Wilhelm,Olsson,0,0,Male,32.0,7.8,347079,Southampton,0,1,Solo,Adult,Common_person,1
+3,Master,Gilbert Sigvard Emanuel,Danbom,0,2,Male,0.3,4.8,347080,Southampton,2,3,Family,Infant,Royals,0
+3,Mrs,Ernst Gilbert (Anna Sigrid Maria Brogren),Danbom,1,1,Female,28.0,4.8,347080,Southampton,2,3,Family,Adult,Common_person,0
+3,Mr,Ernst Gilbert,Danbom,1,1,Male,34.0,4.8,347080,Southampton,2,3,Family,Adult,Common_person,0
+3,Miss,Anna Sofia,Nysten,0,0,Female,22.0,7.8,347081,Southampton,0,1,Solo,Teen,Common_person,1
+3,Miss,Ellis Anna Maria,Andersson,4,2,Female,2.0,4.5,347082,Southampton,6,7,Family,Infant,Common_person,0
+3,Master,Sigvard Harald Elias,Andersson,4,2,Male,4.0,4.5,347082,Southampton,6,7,Family,Child,Royals,0
+3,Miss,Ebba Iris Alfrida,Andersson,4,2,Female,6.0,4.5,347082,Southampton,6,7,Family,Child,Common_person,0
+3,Miss,Ingeborg Constanzia,Andersson,4,2,Female,9.0,4.5,347082,Southampton,6,7,Family,Child,Common_person,0
+3,Miss,Sigrid Elisabeth,Andersson,4,2,Female,11.0,4.5,347082,Southampton,6,7,Family,Child,Common_person,0
+3,Mr,Anders Johan,Andersson,1,5,Male,39.0,4.5,347082,Southampton,6,7,Family,Adult,Common_person,0
+3,Mrs,Anders Johan (Alfrida Konstantia Brogren),Andersson,1,5,Female,39.0,4.5,347082,Southampton,6,7,Family,Adult,Common_person,0
+3,Mr,Ernst Ulrik,Persson,1,0,Male,25.0,7.8,347083,Southampton,1,1,Solo,Teen,Common_person,1
+3,Miss,Velin,Ohman,0,0,Female,22.0,7.8,347085,Southampton,0,1,Solo,Teen,Common_person,1
+3,Miss,Jenny Lovisa,Henriksson,0,0,Female,28.0,7.8,347086,Southampton,0,1,Solo,Adult,Common_person,0
+3,Miss,Ellen Natalia,Pettersson,0,0,Female,18.0,7.8,347087,Southampton,0,1,Solo,Teen,Common_person,0
+3,Miss,Margit Elizabeth,Skoog,3,2,Female,2.0,4.6,347088,Southampton,5,6,Family,Infant,Common_person,0
+3,Master,Harald,Skoog,3,2,Male,4.0,4.6,347088,Southampton,5,6,Family,Child,Royals,0
+3,Miss,Mabel,Skoog,3,2,Female,9.0,4.6,347088,Southampton,5,6,Family,Child,Common_person,0
+3,Master,Karl Thorsten,Skoog,3,2,Male,10.0,4.6,347088,Southampton,5,6,Family,Child,Royals,0
+3,Mr,Wilhelm,Skoog,1,4,Male,40.0,4.6,347088,Southampton,5,6,Family,Adult,Common_person,0
+3,Mrs,William (Anna Bernhardina Karlsson),Skoog,1,4,Female,45.0,4.6,347088,Southampton,5,6,Family,Adult,Common_person,0
+3,Mr,Oskar Arvid,Hedman,0,0,Male,27.0,7.0,347089,Southampton,0,1,Solo,Adult,Common_person,1
+3,Mr,Ernst Herbert,Bjorklund,0,0,Male,18.0,7.8,347090,Southampton,0,1,Solo,Teen,Common_person,0
+3,Miss,Ida Augusta Margareta,Andersson,4,2,Female,38.0,7.8,347091,Southampton,6,1,Solo,Adult,Common_person,0
+3,Mr,William,Alexander,0,0,Male,26.0,7.9,3474,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Nils Johan Goransson,Olsson,0,0,Male,28.0,7.9,347464,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Julius Konrad Eugen,Karlsson,0,0,Male,33.0,7.9,347465,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Paul Edvin,Andreasson,0,0,Male,20.0,7.9,347466,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Nils,Johansson,0,0,Male,29.0,7.9,347467,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Albert,Augustsson,0,0,Male,23.0,7.9,347468,Southampton,0,1,Solo,Teen,Common_person,0
+3,Miss,Olga Elida,Lundin,0,0,Female,23.0,7.9,347469,Southampton,0,1,Solo,Teen,Common_person,1
+3,Miss,Helmina Josefina,Nilsson,0,0,Female,26.0,7.9,347470,Southampton,0,1,Solo,Adult,Common_person,1
+3,Miss,Elin Ester Maria,Braf,0,0,Female,20.0,7.9,347471,Southampton,0,1,Solo,Teen,Common_person,0
+3,Miss,Eleanor Ileen,Johnson,1,1,Female,1.0,3.7,347742,Southampton,2,3,Family,Infant,Common_person,1
+3,Master,Harold Theodor,Johnson,1,1,Male,4.0,3.7,347742,Southampton,2,3,Family,Child,Royals,1
+3,Mrs,Oscar W (Elisabeth Vilhelmina Berg),Johnson,0,2,Female,27.0,3.7,347742,Southampton,2,3,Family,Adult,Common_person,1
+3,Mr,Johan Svensson,Lundahl,0,0,Male,51.0,7.1,347743,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Adolf Mathias Nicolai Olsen,Humblen,0,0,Male,42.0,7.6,348121,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Olaus Jorgensen,Abelseth,0,0,Male,25.0,7.6,348122,Southampton,0,1,Solo,Teen,Common_person,1
+3,Mr,Sigurd Hansen,Moen,0,0,Male,25.0,7.6,348123,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Peter Andreas Lauritz Andersen,Soholt,0,0,Male,19.0,7.6,348124,Southampton,0,1,Solo,Teen,Common_person,0
+3,Miss,Karen Marie,Abelseth,0,0,Female,16.0,7.6,348125,Southampton,0,1,Solo,Child,Common_person,1
+3,Mr,Kanio,Ivanoff,0,0,Male,28.0,7.9,349201,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Minko,Angheloff,0,0,Male,26.0,7.9,349202,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Ristiu,Dantcheff,0,0,Male,25.0,7.9,349203,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Lalio,Jonkoff,0,0,Male,23.0,7.9,349204,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Ilia,Stoytcheff,0,0,Male,19.0,7.9,349205,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Penko,Naidenoff,0,0,Male,22.0,7.9,349206,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Stoytcho,Mionoff,0,0,Male,28.0,7.9,349207,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Ivan,Staneff,0,0,Male,28.0,7.9,349208,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Satio,Coleff,0,0,Male,24.0,7.5,349209,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Peju,Coleff,0,0,Male,36.0,7.5,349210,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Lazar,Minkoff,0,0,Male,21.0,7.9,349211,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Nedelio,Petroff,0,0,Male,19.0,7.9,349212,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Marin,Markoff,0,0,Male,35.0,7.9,349213,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mr,Petco,Slabenoff,0,0,Male,28.0,7.9,349214,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,"Pastcho (""Pentcho"")",Petroff,0,0,Male,28.0,7.9,349215,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Lalio,Todoroff,0,0,Male,28.0,7.9,349216,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Kristo,Laleff,0,0,Male,28.0,7.9,349217,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Minko,Nankoff,0,0,Male,28.0,7.9,349218,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Yoto,Danoff,0,0,Male,27.0,7.9,349219,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Ylio,Ilieff,0,0,Male,28.0,7.9,349220,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Mito,Mitkoff,0,0,Male,28.0,7.9,349221,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Todor,Sdycoff,0,0,Male,28.0,7.9,349222,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Alexander,Radeff,0,0,Male,28.0,7.9,349223,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Guentcho,Bostandyeff,0,0,Male,26.0,7.9,349224,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Mitto,Denkoff,0,0,Male,28.0,7.9,349225,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Valtcho,Dintcheff,0,0,Male,43.0,7.9,349226,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Vasil,Plotcharsky,0,0,Male,28.0,7.9,349227,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Branko,Dakic,0,0,Male,19.0,10.2,349228,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Ivan,Cor,0,0,Male,27.0,7.9,349229,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Bartol,Cor,0,0,Male,35.0,7.9,349230,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Liudevit,Cor,0,0,Male,19.0,7.9,349231,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Mirko,Dika,0,0,Male,17.0,7.9,349232,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Ivan,Mineff,0,0,Male,24.0,7.9,349233,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Christo,Nenkoff,0,0,Male,28.0,7.9,349234,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Stanko,Lyntakoff,0,0,Male,28.0,7.9,349235,Southampton,0,1,Solo,Adult,Common_person,0
+3,Miss,Aloisia,Haas,0,0,Female,24.0,8.8,349236,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mrs,Josef (Josefine Franchi),Arnold-Franchi,1,0,Female,18.0,8.9,349237,Southampton,1,2,Family,Teen,Common_person,0
+3,Mr,Josef,Arnold-Franchi,1,0,Male,25.0,8.9,349237,Southampton,1,2,Family,Teen,Common_person,0
+3,Mr,Marinko,Demetri,0,0,Male,28.0,7.9,349238,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Ivan,Stankovic,0,0,Male,33.0,8.7,349239,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mr,Ivan,Jalsevac,0,0,Male,29.0,7.9,349240,Cherbourge,0,1,Solo,Adult,Common_person,1
+3,Mr,Jozef,Drazenoic,0,0,Male,33.0,7.9,349241,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mr,Stefo,Pavlovic,0,0,Male,32.0,7.9,349242,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Ignjac,Hendekovic,0,0,Male,28.0,7.9,349243,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mrs,Mara,Osman,0,0,Female,31.0,8.7,349244,Southampton,0,1,Solo,Adult,Common_person,1
+3,Miss,Matilda,Petranec,0,0,Female,28.0,7.9,349245,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Milan,Karaic,0,0,Male,30.0,7.9,349246,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Stjepan,Turcin,0,0,Male,36.0,7.9,349247,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Cerin,Balkic,0,0,Male,26.0,7.9,349248,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Tido,Rekic,0,0,Male,38.0,7.9,349249,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Redjo,Delalic,0,0,Male,25.0,7.9,349250,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Husein,Sivic,0,0,Male,40.0,7.9,349251,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Janko,Vovk,0,0,Male,22.0,7.9,349252,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Theodor,Kraeff,0,0,Male,28.0,7.9,349253,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mr,Stanio,Gheorgheff,0,0,Male,28.0,7.9,349254,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mr,Nicola,Matinoff,0,0,Male,28.0,7.9,349255,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Miss,Manca,Karun,0,1,Female,4.0,6.7,349256,Cherbourge,1,2,Family,Child,Common_person,1
+3,Mr,Franz,Karun,0,1,Male,39.0,6.7,349256,Cherbourge,1,2,Family,Adult,Common_person,1
+3,Mr,Johann,Markun,0,0,Male,33.0,7.9,349257,Southampton,0,1,Solo,Adult,Common_person,0
+3,Master,Gosta Leonard,Palsson,3,1,Male,2.0,4.2,349909,Southampton,4,5,Family,Infant,Royals,0
+3,Miss,Stina Viola,Palsson,3,1,Female,3.0,4.2,349909,Southampton,4,5,Family,Child,Common_person,0
+3,Master,Paul Folke,Palsson,3,1,Male,6.0,4.2,349909,Southampton,4,5,Family,Child,Royals,0
+3,Miss,Torborg Danira,Palsson,3,1,Female,8.0,4.2,349909,Southampton,4,5,Family,Child,Common_person,0
+3,Mrs,Nils (Alma Cornelia Berglund),Palsson,0,4,Female,29.0,4.2,349909,Southampton,4,5,Family,Adult,Common_person,0
+3,Mrs,Edvard Bengtsson (Elin Gerda Persson),Lindell,1,0,Female,30.0,7.8,349910,Southampton,1,2,Family,Adult,Common_person,0
+3,Mr,Edvard Bengtsson,Lindell,1,0,Male,36.0,7.8,349910,Southampton,1,2,Family,Adult,Common_person,0
+3,Mr,Ernst Axel Algot,Aronsson,0,0,Male,24.0,7.8,349911,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Gustaf Hjalmar,Edvardsson,0,0,Male,18.0,7.8,349912,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Henrik Juul,Hansen,1,0,Male,26.0,7.9,350025,Southampton,1,1,Solo,Adult,Common_person,0
+3,Mr,Claus Peter,Hansen,2,0,Male,41.0,7.0,350026,Southampton,2,2,Family,Adult,Common_person,0
+3,Mrs,Claus Peter (Jennie L Howard),Hansen,1,0,Female,45.0,7.0,350026,Southampton,1,2,Family,Adult,Common_person,1
+3,Mr,Henry Damsgaard,Hansen,0,0,Male,21.0,7.9,350029,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Gunnar Isidor,Tenglin,0,0,Male,25.0,7.8,350033,Southampton,0,1,Solo,Teen,Common_person,1
+3,Mr,Carl Olof,Jansson,0,0,Male,21.0,7.8,350034,Southampton,0,1,Solo,Teen,Common_person,1
+3,Mr,Olof,Svensson,0,0,Male,24.0,7.8,350035,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Eberhard Thelander,Fischer,0,0,Male,18.0,7.8,350036,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,August Sigfrid,Carlsson,0,0,Male,28.0,7.8,350042,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,"August Edvard (""Wennerstrom"")",Andersson,0,0,Male,27.0,7.8,350043,Southampton,0,1,Solo,Adult,Common_person,1
+3,Mr,Karl Rudolf,Brobeck,0,0,Male,22.0,7.8,350045,Southampton,0,1,Solo,Teen,Common_person,0
+3,Miss,Carla Christine Nielsine,Andersen-Jensen,1,0,Female,19.0,7.9,350046,Southampton,1,1,Solo,Teen,Common_person,1
+3,Mr,Niels Peder,Jensen,0,0,Male,48.0,7.9,350047,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Svend Lauritz,Jensen,1,0,Male,17.0,7.1,350048,Southampton,1,1,Solo,Teen,Common_person,0
+3,Mr,Hans Peder,Jensen,0,0,Male,20.0,7.9,350050,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Erik,Johansson,0,0,Male,22.0,7.8,350052,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Einar Gervasius,Karlsson,0,0,Male,21.0,7.8,350053,Southampton,0,1,Solo,Teen,Common_person,1
+3,Mr,Johan Charles,Asplund,0,0,Male,23.0,7.8,350054,Southampton,0,1,Solo,Teen,Common_person,1
+3,Mr,Nils August,Karlsson,0,0,Male,22.0,7.5,350060,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Thure Edvin,Lundstrom,0,0,Male,32.0,7.6,350403,Southampton,0,1,Solo,Adult,Common_person,1
+3,Mr,Klas Albin,Klasen,1,1,Male,18.0,7.9,350404,Southampton,2,1,Solo,Teen,Common_person,0
+3,Miss,Gertrud Emilia,Klasen,1,1,Female,1.0,6.1,350405,Southampton,2,2,Family,Infant,Common_person,0
+3,Mrs,(Hulda Kristina Eugenia Lofqvist),Klasen,0,2,Female,36.0,6.1,350405,Southampton,2,2,Family,Adult,Common_person,0
+3,Miss,Hulda Amanda Adolfina,Vestrom,0,0,Female,14.0,7.9,350406,Southampton,0,1,Solo,Child,Common_person,0
+3,Miss,Elina,Olsson,0,0,Female,31.0,7.9,350407,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Nils Hilding,Jonsson,0,0,Male,27.0,7.9,350408,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Carl Robert,Carlsson,0,0,Male,24.0,7.9,350409,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,August Ferdinand,Nilsson,0,0,Male,21.0,7.9,350410,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Olof Edvin,Vendel,0,0,Male,20.0,7.9,350416,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Carl,Jonsson,0,0,Male,32.0,7.9,350417,Southampton,0,1,Solo,Adult,Common_person,1
+1,Miss,Marjorie,Newell,1,0,Female,23.0,37.8,35273,Cherbourge,1,3,Family,Teen,Common_person,1
+1,Miss,Madeleine,Newell,1,0,Female,31.0,37.8,35273,Cherbourge,1,3,Family,Adult,Common_person,1
+1,Mr,Arthur Webster,Newell,0,2,Male,58.0,37.8,35273,Cherbourge,2,3,Family,Adult,Common_person,0
+1,Mr,Richard Frasar,White,0,1,Male,21.0,38.6,35281,Southampton,1,2,Family,Teen,Common_person,0
+1,Mr,Percival Wayland,White,0,1,Male,54.0,38.6,35281,Southampton,1,2,Family,Adult,Common_person,0
+3,Miss,"Katherine ""Katie""",Gilnagh,0,0,Female,16.0,7.7,35851,Queenstown,0,1,Solo,Child,Common_person,1
+3,Miss,"Katherine ""Katie""",Mullens,0,0,Female,28.0,7.7,35852,Queenstown,0,1,Solo,Adult,Common_person,1
+3,Mr,George,Patchett,0,0,Male,19.0,7.2,358585,Southampton,0,2,Friends,Teen,Common_person,0
+3,Mr,John,Garfirth,0,0,Male,28.0,7.2,358585,Southampton,0,2,Friends,Adult,Common_person,0
+3,Mr,Frank,Miles,0,0,Male,28.0,8.0,359306,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Frederick,Ware,0,0,Male,28.0,8.0,359309,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,James,Scanlan,0,0,Male,28.0,7.7,36209,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Mr,James George,Reed,0,0,Male,28.0,7.2,362316,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mrs,James (Ellen Needs),Wilkes,1,0,Female,47.0,7.0,363272,Southampton,1,1,Solo,Adult,Common_person,1
+3,Master,"Frank John William ""Frankie""",Goldsmith,0,2,Male,9.0,6.8,363291,Southampton,2,3,Family,Child,Royals,1
+3,Mrs,Frank John (Emily Alice Brown),Goldsmith,1,1,Female,31.0,6.8,363291,Southampton,2,3,Family,Adult,Common_person,1
+3,Mr,Frank John,Goldsmith,1,1,Male,33.0,6.8,363291,Southampton,2,3,Family,Adult,Common_person,0
+3,Mr,Thomas Leonard,Theobald,0,0,Male,34.0,8.0,363294,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,James,Kelly,0,0,Male,44.0,8.0,363592,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Samuel,Niklasson,0,0,Male,28.0,8.0,363611,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Samuel Beard,Risien,0,0,Male,28.0,7.2,364498,Southampton,0,2,Friends,Adult,Common_person,0
+3,Mrs,Samuel (Emma),Risien,0,0,Female,28.0,7.2,364498,Southampton,0,2,Friends,Adult,Common_person,0
+3,Mr,Ernest Portage,Tomlin,0,0,Male,30.5,8.0,364499,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Daniel,Coxon,0,0,Male,59.0,7.2,364500,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,William,Morley,0,0,Male,34.0,8.0,364506,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Ernst William,Torber,0,0,Male,44.0,8.0,364511,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,William Alfred,Brocklebank,0,0,Male,35.0,8.0,364512,Southampton,0,1,Solo,Adult,Common_person,0
+3,Miss,Virginia Ethel,Emanuel,0,0,Female,5.0,6.2,364516,Southampton,0,2,Friends,Child,Common_person,1
+3,Miss,Elizabeth,Dowdell,0,0,Female,30.0,6.2,364516,Southampton,0,2,Friends,Adult,Common_person,1
+3,Miss,Mary,Canavan,0,0,Female,21.0,7.8,364846,Queenstown,0,1,Solo,Teen,Common_person,0
+3,Miss,Mary,Bourke,0,2,Female,28.0,7.8,364848,Queenstown,2,1,Solo,Adult,Common_person,0
+3,Mrs,John (Catherine),Bourke,1,1,Female,32.0,7.8,364849,Queenstown,2,2,Family,Adult,Common_person,0
+3,Mr,John,Bourke,1,1,Male,40.0,7.8,364849,Queenstown,2,2,Family,Adult,Common_person,0
+3,Miss,Mary,Mangan,0,0,Female,30.5,7.8,364850,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Mr,James,Flynn,0,0,Male,28.0,7.8,364851,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Ms,Bridget,O'Donoghue,0,0,Female,28.0,7.8,364856,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Mr,Patrick,Canavan,0,0,Male,21.0,7.8,364858,Queenstown,0,1,Solo,Teen,Common_person,0
+3,Miss,Honora,Fleming,0,0,Female,28.0,7.8,364859,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Mr,Jeremiah,Burke,0,0,Male,19.0,6.8,365222,Queenstown,0,1,Solo,Teen,Common_person,0
+3,Miss,"Hanora ""Nora""",Hegarty,0,0,Female,18.0,6.8,365226,Queenstown,0,1,Solo,Teen,Common_person,0
+3,Mr,William,Foley,0,0,Male,28.0,7.8,365235,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Miss,Hannah,Naughton,0,0,Female,28.0,7.8,365237,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Mr,Michael,McEvoy,0,0,Male,28.0,7.8,36568,Queenstown,0,2,Friends,Adult,Common_person,0
+3,Miss,Nora,Murphy,0,0,Female,28.0,7.8,36568,Queenstown,0,2,Friends,Adult,Common_person,1
+3,Mr,Patrick,O'Connor,0,0,Male,28.0,7.8,366713,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Miss,Agnes,McCoy,2,0,Female,28.0,7.7,367226,Queenstown,2,3,Family,Adult,Common_person,1
+3,Miss,Alicia,McCoy,2,0,Female,28.0,7.7,367226,Queenstown,2,3,Family,Adult,Common_person,1
+3,Mr,Bernard,McCoy,2,0,Male,28.0,7.7,367226,Queenstown,2,3,Family,Adult,Common_person,1
+3,Mr,John,Kiernan,1,0,Male,28.0,7.8,367227,Queenstown,1,1,Solo,Adult,Common_person,0
+3,Mr,Thomas Joseph,McCormack,0,0,Male,28.0,7.8,367228,Queenstown,0,1,Solo,Adult,Common_person,1
+3,Mr,Philip,Kiernan,1,0,Male,28.0,7.8,367229,Queenstown,1,1,Solo,Adult,Common_person,0
+3,Miss,"Katherine ""Kate""",Murphy,1,0,Female,28.0,7.8,367230,Queenstown,1,2,Family,Adult,Common_person,1
+3,Miss,Margaret Jane,Murphy,1,0,Female,28.0,7.8,367230,Queenstown,1,2,Family,Adult,Common_person,1
+3,Miss,"Helen ""Ellen""",Carr,0,0,Female,16.0,7.8,367231,Queenstown,0,1,Solo,Child,Common_person,1
+3,Mr,James,Farrell,0,0,Male,40.5,7.8,367232,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Mr,Matthew,Sadlier,0,0,Male,28.0,7.7,367655,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Mr,John,Flynn,0,0,Male,28.0,7.0,368323,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Miss,Jeannie,Carr,0,0,Female,37.0,7.8,368364,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Mr,Patrick,O'Keefe,0,0,Male,28.0,7.8,368402,Queenstown,0,1,Solo,Adult,Common_person,1
+3,Mr,Patrick,Fox,0,0,Male,28.0,7.8,368573,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Mr,Martin,Gallagher,0,0,Male,25.0,7.7,36864,Queenstown,0,1,Solo,Teen,Common_person,0
+3,Mr,Thomas J,Kilgannon,0,0,Male,28.0,7.7,36865,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Miss,Margareth,Mannion,0,0,Female,28.0,7.7,36866,Queenstown,0,1,Solo,Adult,Common_person,1
+3,Miss,Elizabeth,Doyle,0,0,Female,24.0,7.8,368702,Queenstown,0,1,Solo,Teen,Common_person,0
+3,Mr,Robert,Mernagh,0,0,Male,28.0,7.8,368703,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Mr,John,Kennedy,0,0,Male,28.0,7.8,368783,Queenstown,0,1,Solo,Adult,Common_person,1
+1,Miss,Caroline,Bonnell,0,0,Female,30.0,41.2,36928,Southampton,0,4,Friends,Adult,Common_person,1
+1,Miss,Mary Natalie,Wick,0,2,Female,31.0,41.2,36928,Southampton,2,4,Family,Adult,Common_person,1
+1,Mrs,George Dennick (Mary Hitchcock),Wick,1,1,Female,45.0,41.2,36928,Southampton,2,4,Family,Adult,Common_person,1
+1,Mr,George Dennick,Wick,1,1,Male,57.0,41.2,36928,Southampton,2,4,Family,Adult,Common_person,0
+1,Mrs,Walter Bertram (Martha Eustis),Stephenson,1,0,Female,52.0,39.2,36947,Cherbourge,1,2,Family,Adult,Common_person,1
+1,Miss,Elizabeth Mussey,Eustis,1,0,Female,54.0,39.2,36947,Cherbourge,1,2,Family,Adult,Common_person,1
+1,Mr,Frederick,Sutton,0,0,Male,61.0,32.3,36963,Southampton,0,1,Solo,Senior,Common_person,0
+1,Mr,William Anderson,Walker,0,0,Male,47.0,34.0,36967,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mrs,Henry Birkhardt (Irene Wallach),Harris,1,0,Female,35.0,41.8,36973,Southampton,1,2,Family,Adult,Common_person,1
+1,Mr,Henry Birkhardt,Harris,1,0,Male,45.0,41.8,36973,Southampton,1,2,Family,Adult,Common_person,0
+3,Mr,Thomas,Storey,0,0,Male,60.5,14.5,3701,Southampton,0,1,Solo,Senior,Common_person,0
+3,Miss,Salli Helena,Rosblom,1,1,Female,2.0,6.7,370129,Southampton,2,3,Family,Infant,Common_person,0
+3,Mr,Viktor Richard,Rosblom,1,1,Male,18.0,6.7,370129,Southampton,2,3,Family,Teen,Common_person,0
+3,Mrs,Viktor (Helena Wilhelmina),Rosblom,0,2,Female,41.0,6.7,370129,Southampton,2,3,Family,Adult,Common_person,0
+3,Mr,Thomas,O'Brien,1,0,Male,28.0,7.8,370365,Queenstown,1,2,Family,Adult,Common_person,0
+3,Mrs,"Thomas (Johanna ""Hannah"" Godfrey)",O'Brien,1,0,Female,28.0,7.8,370365,Queenstown,1,2,Family,Adult,Common_person,1
+3,Miss,Bridget,McNeill,0,0,Female,28.0,7.8,370368,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Mr,Patrick,Connors,0,0,Male,70.5,7.8,370369,Queenstown,0,1,Solo,Senior,Common_person,0
+3,Miss,"Margaret ""Maggie""",Madigan,0,0,Female,28.0,7.8,370370,Queenstown,0,1,Solo,Adult,Common_person,1
+3,Miss,Mary,Lennon,1,0,Female,28.0,7.8,370371,Queenstown,1,2,Family,Adult,Common_person,0
+3,Mr,Denis,Lennon,1,0,Male,28.0,7.8,370371,Queenstown,1,2,Family,Adult,Common_person,0
+3,Mr,Martin,McMahon,0,0,Male,28.0,7.8,370372,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Miss,Kate,Connolly,0,0,Female,22.0,7.8,370373,Queenstown,0,1,Solo,Teen,Common_person,1
+3,Mr,Patrick,Shaughnessy,0,0,Male,28.0,7.8,370374,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Miss,"Hanora ""Nora""",Healy,0,0,Female,28.0,7.8,370375,Queenstown,0,1,Solo,Adult,Common_person,1
+3,Mr,Patrick,Dooley,0,0,Male,32.0,7.8,370376,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Mr,John,Horgan,0,0,Male,28.0,7.8,370377,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Mr,Maurice,O'Connor,0,0,Male,28.0,7.8,371060,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Mr,Patrick,Colbert,0,0,Male,24.0,7.2,371109,Queenstown,0,1,Solo,Teen,Common_person,0
+3,Miss,Bertha,Moran,1,0,Female,28.0,8.1,371110,Queenstown,1,3,Family,Adult,Common_person,1
+3,Mr,Daniel J,Moran,1,0,Male,28.0,8.1,371110,Queenstown,1,3,Family,Adult,Common_person,0
+3,Mr,Patrick,Ryan,0,0,Male,28.0,8.1,371110,Queenstown,0,3,Friends,Adult,Common_person,0
+3,Miss,Laura Alice,Cribb,0,1,Female,17.0,8.0,371362,Southampton,1,2,Family,Teen,Common_person,1
+3,Mr,John Hatfield,Cribb,0,1,Male,44.0,8.0,371362,Southampton,1,2,Family,Adult,Common_person,0
+3,Mr,Thomas Rowan,Morrow,0,0,Male,28.0,7.8,372622,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Mr,William Henry,Allen,0,0,Male,35.0,8.0,373450,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Rahamin Haim,Moutal,0,0,Male,28.0,8.0,374746,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Abraham (David Lishin),Harmer,0,0,Male,25.0,7.2,374887,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Charles Joseph,Shorney,0,0,Male,28.0,8.0,374910,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Robert,Guest,0,0,Male,28.0,8.0,376563,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Percival,Thorneycroft,1,0,Male,28.0,8.0,376564,Southampton,1,2,Family,Adult,Common_person,0
+3,Mrs,Percival (Florence Kate White),Thorneycroft,1,0,Female,28.0,8.0,376564,Southampton,1,2,Family,Adult,Common_person,1
+3,Mrs,Neal (Eileen O'Leary),McNamee,1,0,Female,19.0,8.0,376566,Southampton,1,2,Family,Teen,Common_person,0
+3,Mr,Neal,McNamee,1,0,Male,24.0,8.0,376566,Southampton,1,2,Family,Teen,Common_person,0
+3,Miss,Delia,Henry,0,0,Female,28.0,7.8,382649,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Miss,"Margaret Marcella ""Maggie""",Daly,0,0,Female,30.0,7.0,382650,Queenstown,0,1,Solo,Adult,Common_person,1
+3,Mr,Eugene Patrick,Daly,0,0,Male,29.0,7.8,382651,Queenstown,0,1,Solo,Adult,Common_person,1
+3,Master,Eugene,Rice,4,1,Male,2.0,4.9,382652,Queenstown,5,6,Family,Infant,Royals,0
+3,Master,Arthur,Rice,4,1,Male,4.0,4.9,382652,Queenstown,5,6,Family,Child,Royals,0
+3,Master,Eric,Rice,4,1,Male,7.0,4.9,382652,Queenstown,5,6,Family,Child,Royals,0
+3,Master,George Hugh,Rice,4,1,Male,8.0,4.9,382652,Queenstown,5,6,Family,Child,Royals,0
+3,Master,Albert,Rice,4,1,Male,10.0,4.9,382652,Queenstown,5,6,Family,Child,Royals,0
+3,Mrs,William (Margaret Norton),Rice,0,5,Female,39.0,4.9,382652,Queenstown,5,6,Family,Adult,Common_person,0
+3,Miss,Bertha E,Mulvihill,0,0,Female,24.0,7.8,382653,Queenstown,0,1,Solo,Teen,Common_person,1
+3,Mr,Roger,Tobin,0,0,Male,28.0,7.8,383121,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Miss,"Catherine ""Katie""",McCarthy,0,0,Female,28.0,7.8,383123,Queenstown,0,1,Solo,Adult,Common_person,1
+3,Mr,Edward,Ryan,0,0,Male,28.0,7.8,383162,Queenstown,0,1,Solo,Adult,Common_person,1
+3,Mr,Thomas,Smith,0,0,Male,28.0,7.8,384461,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Mr,Thomas Henry,Davison,1,0,Male,28.0,8.0,386525,Southampton,1,2,Family,Adult,Common_person,0
+3,Mrs,Thomas Henry (Mary E Finck),Davison,1,0,Female,28.0,8.0,386525,Southampton,1,2,Family,Adult,Common_person,1
+3,Master,Philip Frank,Aks,0,1,Male,0.8,4.7,392091,Southampton,1,2,Family,Infant,Royals,1
+3,Mrs,Sam (Leah Rosen),Aks,0,1,Female,18.0,4.7,392091,Southampton,1,2,Family,Teen,Common_person,1
+3,Mr,Maurice,Sirota,0,0,Male,28.0,8.0,392092,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Alfred John,Carver,0,0,Male,28.0,7.2,392095,Southampton,0,1,Solo,Adult,Common_person,0
+3,Master,Meier,Moor,0,1,Male,6.0,6.2,392096,Southampton,1,2,Family,Child,Royals,1
+3,Mrs,(Beila),Moor,0,1,Female,27.0,6.2,392096,Southampton,1,2,Family,Adult,Common_person,1
+3,Mr,Henry,Hart,0,0,Male,28.0,6.9,394140,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Master,Henry Forbes,Lefebre,3,1,Male,28.0,5.1,4133,Southampton,4,5,Family,Adult,Royals,0
+3,Miss,Ida,Lefebre,3,1,Female,28.0,5.1,4133,Southampton,4,5,Family,Adult,Common_person,0
+3,Miss,Jeannie,Lefebre,3,1,Female,28.0,5.1,4133,Southampton,4,5,Family,Adult,Common_person,0
+3,Miss,Mathilde,Lefebre,3,1,Female,28.0,5.1,4133,Southampton,4,5,Family,Adult,Common_person,0
+3,Mrs,Frank (Frances),Lefebre,0,4,Female,28.0,5.1,4133,Southampton,4,5,Family,Adult,Common_person,0
+3,Mrs,(Hedwig),Turkula,0,0,Female,63.0,9.6,4134,Southampton,0,1,Solo,Senior,Common_person,1
+3,Miss,Kristina Sofia,Laitinen,0,0,Female,37.0,9.6,4135,Southampton,0,1,Solo,Adult,Common_person,0
+3,Miss,Katriina,Jussila,1,0,Female,20.0,9.8,4136,Southampton,1,1,Solo,Teen,Common_person,0
+3,Miss,Mari Aina,Jussila,1,0,Female,21.0,9.8,4137,Southampton,1,1,Solo,Teen,Common_person,0
+3,Miss,Anna Sofia,Turja,0,0,Female,18.0,9.8,4138,Southampton,0,1,Solo,Teen,Common_person,1
+3,Mr,Karl Siegwart Andreas,Olsen,0,1,Male,42.0,8.4,4579,Southampton,1,1,Solo,Adult,Common_person,0
+3,Mr,"David John ""Dai""",Bowen,0,0,Male,21.0,8.0,54636,Southampton,0,2,Friends,Teen,Common_person,0
+3,Mr,Leslie,Williams,0,0,Male,28.5,8.0,54636,Southampton,0,2,Friends,Adult,Common_person,0
+1,Mr,Edward Pomeroy,Colley,0,0,Male,47.0,25.6,5727,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Ingvald Olai Olsen,Hagland,1,0,Male,28.0,20.0,65303,Southampton,1,1,Solo,Adult,Common_person,0
+3,Mr,Konrad Mathias Reiersen,Hagland,1,0,Male,28.0,20.0,65304,Southampton,1,1,Solo,Adult,Common_person,0
+3,Mrs,(Lena Jacobsen Solvang),Rasmussen,0,0,Female,28.0,8.1,65305,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Bernt,Johannesen-Bratthammer,0,0,Male,28.0,8.1,65306,Southampton,0,1,Solo,Adult,Common_person,1
+3,Mr,Thor Anderson,Olsvigen,0,0,Male,20.0,9.2,6563,Southampton,0,1,Solo,Teen,Common_person,0
+1,Mr,William Edward,Hipkins,0,0,Male,55.0,50.0,680,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mr,Arthur Ernest,Nicholson,0,0,Male,64.0,26.0,693,Southampton,0,1,Solo,Senior,Common_person,0
+1,Mr,Charles Cresson,Jones,0,0,Male,46.0,26.0,694,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mr,Frans Olof,Carlsson,0,0,Male,33.0,5.0,695,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Karl Johan,Salander,0,0,Male,24.0,9.3,7266,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Nils Martin,Odahl,0,0,Male,23.0,9.2,7267,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Olaf Elon,Osen,0,0,Male,16.0,4.6,7534,Southampton,0,2,Friends,Child,Common_person,0
+3,Mr,Alfred Ossian,Gustafsson,0,0,Male,20.0,4.9,7534,Southampton,0,2,Friends,Teen,Common_person,0
+3,Mr,Johan Cervin,Svensson,0,0,Male,14.0,9.2,7538,Southampton,0,1,Solo,Child,Common_person,1
+3,Mr,Gustaf Joel,Johansson,0,0,Male,33.0,8.7,7540,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,August Viktor,Larsson,0,0,Male,29.0,9.5,7545,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mrs,Johan (Johanna Persdotter Larsson),Ahlin,1,0,Female,40.0,9.5,7546,Southampton,1,1,Solo,Adult,Common_person,0
+3,Miss,Hilda Maria,Hellstrom,0,0,Female,22.0,9.0,7548,Southampton,0,1,Solo,Teen,Common_person,1
+3,Miss,Gerda Ulrika,Dahlberg,0,0,Female,22.0,10.5,7552,Southampton,0,1,Solo,Teen,Common_person,0
+3,Miss,Ida Sofia,Strandberg,0,0,Female,22.0,9.8,7553,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Karl Edwart,Dahl,0,0,Male,45.0,8.0,7598,Southampton,0,1,Solo,Adult,Common_person,1
+3,Mr,Patrick,Lane,0,0,Male,28.0,7.8,7935,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Mr,Daniel Danielsen,Gronnestad,0,0,Male,32.0,8.4,8471,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Johannes Halvorsen,Kalvik,0,0,Male,21.0,8.4,8475,Southampton,0,1,Solo,Teen,Common_person,0
+3,Miss,Katherine,McGowan,0,0,Female,35.0,7.8,9232,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Miss,"Anna Katherine ""Annie Kate""",Kelly,0,0,Female,28.0,7.8,9234,Queenstown,0,1,Solo,Adult,Common_person,1
+3,Miss,May Elizabeth,Howard,0,0,Female,28.0,8.0,A. 2. 39186,Southampton,0,1,Solo,Adult,Common_person,1
+3,Mr,Ernest Charles,Cann,0,0,Male,21.0,8.0,A./5. 2152,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Joseph,Murdlin,0,0,Male,28.0,8.0,A./5. 3235,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,William Henry,Nancarrow,0,0,Male,33.0,8.0,A./5. 3338,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Alfonzo,Meo,0,0,Male,55.5,8.0,A.5. 11206,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Francis William,Somerton,0,0,Male,30.0,8.0,A.5. 18509,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Woolf,Spector,0,0,Male,28.0,8.0,A.5. 3236,Southampton,0,1,Solo,Adult,Common_person,0
+3,Miss,Emily Louisa,Badman,0,0,Female,18.0,8.0,A/4 31416,Southampton,0,1,Solo,Teen,Common_person,1
+3,Mr,Edward Roland,Stanley,0,0,Male,21.0,8.0,A/4 45380,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,John Samuel,Davies,2,0,Male,21.0,8.1,A/4 48871,Southampton,2,3,Family,Teen,Common_person,0
+3,Mr,Alfred J,Davies,2,0,Male,24.0,8.1,A/4 48871,Southampton,2,3,Family,Teen,Common_person,0
+3,Mr,James,Lester,0,0,Male,39.0,8.1,A/4 48871,Southampton,0,3,Friends,Adult,Common_person,0
+3,Mr,Joseph,Davies,2,0,Male,17.0,8.0,A/4 48873,Southampton,2,1,Solo,Teen,Common_person,0
+3,Mr,Alfred George John,Rush,0,0,Male,16.0,8.0,A/4. 20589,Southampton,0,1,Solo,Child,Common_person,0
+3,Mr,Phillippe,Wiseman,0,0,Male,28.0,7.2,A/4. 34244,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Richard Cater,Nosworthy,0,0,Male,21.0,7.8,A/4. 39886,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Arthur,Ford,0,0,Male,28.0,8.0,A/5 1478,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Owen Harris,Braund,1,0,Male,22.0,7.2,A/5 21171,Southampton,1,1,Solo,Teen,Common_person,0
+3,Mr,Samuel,Dennis,0,0,Male,22.0,7.2,A/5 21172,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,"John Hall (""Henry"")",Lovell,0,0,Male,20.5,7.2,A/5 21173,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,John Henry,Perkin,0,0,Male,22.0,7.2,A/5 21174,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,William,Dennis,0,0,Male,36.0,7.2,A/5 21175,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,"Howard Hugh ""Harry""",Williams,0,0,Male,28.0,8.0,A/5 2466,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Joseph,Peduzzi,0,0,Male,28.0,8.0,A/5 2817,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Jacob,Cook,0,0,Male,43.0,8.0,A/5 3536,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,"Gurshon ""Gus""",Cohen,0,0,Male,18.0,8.0,A/5 3540,Southampton,0,1,Solo,Teen,Common_person,1
+3,Mr,Richard Henry,Rouse,0,0,Male,50.0,8.0,A/5 3594,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,William James,Elsbury,0,0,Male,47.0,7.2,A/5 3902,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Edward Arthur,Dorking,0,0,Male,19.0,8.0,A/5. 10482,Southampton,0,1,Solo,Teen,Common_person,1
+3,Mr,David,Charters,0,0,Male,21.0,7.7,A/5. 13032,Queenstown,0,1,Solo,Teen,Common_person,0
+3,Mr,William Henry,Saundercock,0,0,Male,20.0,8.0,A/5. 2151,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mrs,William Arthur (Cordelia K Stanlick),Lobb,1,0,Female,26.0,8.0,A/5. 3336,Southampton,1,2,Family,Adult,Common_person,0
+3,Mr,William Arthur,Lobb,1,0,Male,30.0,8.0,A/5. 3336,Southampton,1,2,Family,Adult,Common_person,0
+3,Mrs,Alexander A (Grace Charity Laury),Robins,1,0,Female,47.0,7.2,A/5. 3337,Southampton,1,2,Family,Adult,Common_person,0
+3,Mr,Alexander A,Robins,1,0,Male,50.0,7.2,A/5. 3337,Southampton,1,2,Family,Adult,Common_person,0
+3,Master,Walter John,van Billiard,1,1,Male,11.5,4.8,A/5. 851,Southampton,2,3,Family,Child,Royals,0
+3,Master,James William,van Billiard,1,1,Male,28.0,4.8,A/5. 851,Southampton,2,3,Family,Adult,Royals,0
+3,Mr,Austin Blyler,van Billiard,0,2,Male,40.5,4.8,A/5. 851,Southampton,2,3,Family,Adult,Common_person,0
+3,Mr,Simon,Maisner,0,0,Male,28.0,8.0,A/S 2816,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Leonard Charles,Moore,0,0,Male,28.0,8.0,A4. 54510,Southampton,0,1,Solo,Adult,Common_person,0
+3,Miss,Kate,Hagardon,0,0,Female,17.0,7.7,AQ/3. 30631,Queenstown,0,1,Solo,Teen,Common_person,0
+3,Mr,John,Mahon,0,0,Male,28.0,7.8,AQ/4 3130,Queenstown,0,1,Solo,Adult,Common_person,0
+3,Master,Artur Karl,Olsen,0,1,Male,9.0,3.2,C 17368,Southampton,1,1,Solo,Child,Royals,1
+3,Mr,Fridtjof Arne,Madsen,0,0,Male,24.0,7.1,C 17369,Southampton,0,1,Solo,Teen,Common_person,1
+3,Mr,Johan Martin,Holthen,0,0,Male,28.0,7.5,C 4001,Southampton,0,3,Friends,Adult,Common_person,0
+3,Mr,Henry Margido,Olsen,0,0,Male,28.0,7.5,C 4001,Southampton,0,3,Friends,Adult,Common_person,0
+3,Mr,Albert Karvin,Andersen,0,0,Male,32.0,7.5,C 4001,Southampton,0,3,Friends,Adult,Common_person,0
+3,Mr,John Fredrik Alexander,Holm,0,0,Male,43.0,6.4,C 7075,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Mauritz Nils Martin,Adahl,0,0,Male,30.0,7.2,C 7076,Southampton,0,1,Solo,Adult,Common_person,0
+3,Miss,Aurora Adelia,Landergren,0,0,Female,22.0,7.2,C 7077,Southampton,0,1,Solo,Teen,Common_person,1
+2,Mr,Joseph Charles,Fillbrook,0,0,Male,18.0,10.5,C.A. 15185,Southampton,0,1,Solo,Teen,Common_person,0
+2,Mr,David,Reeves,0,0,Male,36.0,10.5,C.A. 17248,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,Johan Henrik Johannesson,Kvillner,0,0,Male,31.0,10.5,C.A. 18723,Southampton,0,1,Solo,Adult,Common_person,0
+3,Miss,"Elizabeth Gladys ""Millvina""",Dean,1,2,Female,0.2,5.2,C.A. 2315,Southampton,3,4,Family,Infant,Common_person,1
+3,Master,Bertram Vere,Dean,1,2,Male,1.0,5.2,C.A. 2315,Southampton,3,4,Family,Infant,Royals,1
+3,Mr,Bertram Frank,Dean,1,2,Male,26.0,5.2,C.A. 2315,Southampton,3,4,Family,Adult,Common_person,0
+3,Mrs,Bertram (Eva Georgetta Light),Dean,1,2,Female,33.0,5.2,C.A. 2315,Southampton,3,4,Family,Adult,Common_person,1
+2,Mr,Edward H,Wheadon,0,0,Male,66.0,10.5,C.A. 24579,Southampton,0,1,Solo,Senior,Common_person,0
+2,Mr,Henry Michael,Mitchell,0,0,Male,70.0,10.5,C.A. 24580,Southampton,0,1,Solo,Senior,Common_person,0
+3,Master,Eugene Joseph,Abbott,0,2,Male,13.0,6.7,C.A. 2673,Southampton,2,3,Family,Child,Royals,0
+3,Mr,Rossmore Edward,Abbott,1,1,Male,16.0,6.7,C.A. 2673,Southampton,2,3,Family,Child,Common_person,0
+3,Mrs,Stanton (Rosa Hunt),Abbott,1,1,Female,35.0,6.7,C.A. 2673,Southampton,2,3,Family,Adult,Common_person,1
+2,Mr,Samuel James Hayden,Sobey,0,0,Male,25.0,13.0,C.A. 29178,Southampton,0,1,Solo,Teen,Common_person,0
+2,Mrs,(Elizabeth Ramell),Nye,0,0,Female,29.0,10.5,C.A. 29395,Southampton,0,1,Solo,Adult,Common_person,1
+2,Mr,Robert William Norman,Leyson,0,0,Male,24.0,10.5,C.A. 29566,Southampton,0,1,Solo,Teen,Common_person,0
+2,Mr,William,Gilbert,0,0,Male,47.0,10.5,C.A. 30769,Southampton,0,1,Solo,Adult,Common_person,0
+2,Miss,Emily,Rugg,0,0,Female,21.0,10.5,C.A. 31026,Southampton,0,1,Solo,Teen,Common_person,1
+2,Mr,Ernest Wilfred,Jefferys,2,0,Male,22.0,10.5,C.A. 31029,Southampton,2,3,Family,Teen,Common_person,0
+2,Mr,Clifford Thomas,Jefferys,2,0,Male,24.0,10.5,C.A. 31029,Southampton,2,3,Family,Teen,Common_person,0
+2,Mr,Herbert,Denbury,0,0,Male,25.0,10.5,C.A. 31029,Southampton,0,3,Friends,Teen,Common_person,0
+2,Mr,Charles Robert,Baimbrigge,0,0,Male,23.0,10.5,C.A. 31030,Southampton,0,1,Solo,Teen,Common_person,0
+2,Miss,"Marjorie ""Lottie""",Collyer,0,2,Female,8.0,8.7,C.A. 31921,Southampton,2,3,Family,Child,Common_person,1
+2,Mr,Harvey,Collyer,1,1,Male,31.0,8.7,C.A. 31921,Southampton,2,3,Family,Adult,Common_person,0
+2,Mrs,Harvey (Charlotte Annie Tate),Collyer,1,1,Female,31.0,8.7,C.A. 31921,Southampton,2,3,Family,Adult,Common_person,1
+2,Mr,Stephen Curnow,Jenkin,0,0,Male,32.0,10.5,C.A. 33111,Southampton,0,1,Solo,Adult,Common_person,0
+2,Master,John Morgan Jr,Davies,1,1,Male,8.0,9.2,C.A. 33112,Southampton,2,4,Family,Child,Royals,1
+2,Mr,Joseph Charles,Nicholls,1,1,Male,19.0,9.2,C.A. 33112,Southampton,2,4,Family,Teen,Common_person,0
+2,Miss,Maude,Sincock,0,0,Female,20.0,9.2,C.A. 33112,Southampton,0,4,Friends,Teen,Common_person,1
+2,Mrs,John Morgan (Elizabeth Agnes Mary White),Davies,0,2,Female,48.0,9.2,C.A. 33112,Southampton,2,4,Family,Adult,Common_person,1
+2,Miss,Bertha J,Watt,0,0,Female,12.0,7.9,C.A. 33595,Southampton,0,2,Friends,Child,Common_person,1
+2,Mrs,"James (Elizabeth ""Bessie"" Inglis Milne)",Watt,0,0,Female,40.0,7.9,C.A. 33595,Southampton,0,2,Friends,Adult,Common_person,1
+2,Mr,Frank Thomas,Andrew,0,0,Male,25.0,10.5,C.A. 34050,Southampton,0,1,Solo,Teen,Common_person,0
+2,Mrs,(Amelia Milley),Lemore,0,0,Female,34.0,10.5,C.A. 34260,Southampton,0,1,Solo,Adult,Common_person,1
+2,Mr,Emilio Ilario Giuseppe,Portaluppi,0,0,Male,30.0,12.7,C.A. 34644,Cherbourge,0,1,Solo,Adult,Common_person,1
+2,Miss,Barbara J,West,1,2,Female,0.9,7.0,C.A. 34651,Southampton,3,4,Family,Infant,Common_person,1
+2,Miss,Constance Mirium,West,1,2,Female,5.0,7.0,C.A. 34651,Southampton,3,4,Family,Child,Common_person,1
+2,Mrs,Edwy Arthur (Ada Mary Worth),West,1,2,Female,33.0,7.0,C.A. 34651,Southampton,3,4,Family,Adult,Common_person,1
+2,Mr,Edwy Arthur,West,1,2,Male,36.0,7.0,C.A. 34651,Southampton,3,4,Family,Adult,Common_person,0
+3,Master,"William Loch ""William""",Coutts,1,1,Male,3.0,5.3,C.A. 37671,Southampton,2,3,Family,Child,Royals,1
+3,Master,"Eden Leslie ""Neville""",Coutts,1,1,Male,9.0,5.3,C.A. 37671,Southampton,2,3,Family,Child,Royals,1
+3,Mrs,"William (Winnie ""Minnie"" Treanor)",Coutts,0,2,Female,36.0,5.3,C.A. 37671,Southampton,2,3,Family,Adult,Common_person,1
+3,Mr,George William,MacKay,0,0,Male,28.0,7.6,C.A. 42795,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Charles William,Warren,0,0,Male,28.0,7.6,C.A. 49867,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Anthony,Abbing,0,0,Male,42.0,7.6,C.A. 5547,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Frederick William,Shellard,0,0,Male,28.0,7.6,C.A. 6212,Southampton,0,2,Friends,Adult,Common_person,0
+3,Mr,Thomas James,Everett,0,0,Male,40.5,7.6,C.A. 6212,Southampton,0,2,Friends,Adult,Common_person,0
+2,Mr,Frederick James,Banfield,0,0,Male,28.0,10.5,C.A./SOTON 34068,Southampton,0,1,Solo,Adult,Common_person,0
+3,Master,Sidney Leonard,Goodwin,5,2,Male,1.0,5.9,CA 2144,Southampton,7,8,Family,Infant,Royals,0
+3,Master,Harold Victor,Goodwin,5,2,Male,9.0,5.9,CA 2144,Southampton,7,8,Family,Child,Royals,0
+3,Miss,Jessie Allis,Goodwin,5,2,Female,10.0,5.9,CA 2144,Southampton,7,8,Family,Child,Common_person,0
+3,Master,William Frederick,Goodwin,5,2,Male,11.0,5.9,CA 2144,Southampton,7,8,Family,Child,Royals,0
+3,Mr,Charles Edward,Goodwin,5,2,Male,14.0,5.9,CA 2144,Southampton,7,8,Family,Child,Common_person,0
+3,Miss,Lillian Amy,Goodwin,5,2,Female,16.0,5.9,CA 2144,Southampton,7,8,Family,Child,Common_person,0
+3,Mr,Charles Frederick,Goodwin,1,6,Male,40.0,5.9,CA 2144,Southampton,7,8,Family,Adult,Common_person,0
+3,Mrs,Frederick (Augusta Tyler),Goodwin,1,6,Female,43.0,5.9,CA 2144,Southampton,7,8,Family,Adult,Common_person,0
+2,Mr,John James,Ware,1,0,Male,30.0,10.5,CA 31352,Southampton,1,2,Family,Adult,Common_person,0
+2,Mrs,John James (Florence Louise Long),Ware,0,0,Female,31.0,10.5,CA 31352,Southampton,0,2,Friends,Adult,Common_person,1
+3,Miss,Amy Zillah Elsie,Stanley,0,0,Female,23.0,7.6,CA. 2314,Southampton,0,1,Solo,Teen,Common_person,1
+3,Master,William Henry,Sage,8,2,Male,14.5,6.3,CA. 2343,Southampton,10,11,Family,Child,Royals,0
+3,Master,Thomas Henry,Sage,8,2,Male,28.0,6.3,CA. 2343,Southampton,10,11,Family,Adult,Royals,0
+3,Miss,Ada,Sage,8,2,Female,28.0,6.3,CA. 2343,Southampton,10,11,Family,Adult,Common_person,0
+3,Miss,Constance Gladys,Sage,8,2,Female,28.0,6.3,CA. 2343,Southampton,10,11,Family,Adult,Common_person,0
+3,Miss,"Dorothy Edith ""Dolly""",Sage,8,2,Female,28.0,6.3,CA. 2343,Southampton,10,11,Family,Adult,Common_person,0
+3,Miss,Stella Anna,Sage,8,2,Female,28.0,6.3,CA. 2343,Southampton,10,11,Family,Adult,Common_person,0
+3,Mr,Douglas Bullen,Sage,8,2,Male,28.0,6.3,CA. 2343,Southampton,10,11,Family,Adult,Common_person,0
+3,Mr,Frederick,Sage,8,2,Male,28.0,6.3,CA. 2343,Southampton,10,11,Family,Adult,Common_person,0
+3,Mr,George John Jr,Sage,8,2,Male,28.0,6.3,CA. 2343,Southampton,10,11,Family,Adult,Common_person,0
+3,Mr,John George,Sage,1,9,Male,28.0,6.3,CA. 2343,Southampton,10,11,Family,Adult,Common_person,0
+3,Mrs,John (Annie Bullen),Sage,1,9,Female,28.0,6.3,CA. 2343,Southampton,10,11,Family,Adult,Common_person,0
+1,Mrs,Thornton (Orian Hays),Davidson,1,2,Female,27.0,26.0,F.C. 12750,Southampton,3,2,Family,Adult,Common_person,1
+1,Mr,Thornton,Davidson,1,0,Male,31.0,26.0,F.C. 12750,Southampton,1,2,Family,Adult,Common_person,0
+1,Mr,Alfred Fernand,Omont,0,0,Male,28.0,25.7,F.C. 12998,Cherbourge,0,1,Solo,Adult,Common_person,1
+2,Miss,Nellie,Walcroft,0,0,Female,31.0,10.5,F.C.C. 13528,Southampton,0,2,Friends,Adult,Common_person,1
+2,Miss,Clear Annie,Cameron,0,0,Female,35.0,10.5,F.C.C. 13528,Southampton,0,2,Friends,Adult,Common_person,1
+2,Miss,Eva Miriam,Hart,0,2,Female,7.0,8.7,F.C.C. 13529,Southampton,2,3,Family,Child,Common_person,1
+2,Mr,Benjamin,Hart,1,1,Male,43.0,8.7,F.C.C. 13529,Southampton,2,3,Family,Adult,Common_person,0
+2,Mrs,Benjamin (Esther Ada Bloomfield),Hart,1,1,Female,45.0,8.7,F.C.C. 13529,Southampton,2,3,Family,Adult,Common_person,1
+2,Miss,Ellen,Toomey,0,0,Female,50.0,10.5,F.C.C. 13531,Southampton,0,1,Solo,Adult,Common_person,1
+2,Mrs,J Frank (Claire Bennett),Karnes,0,0,Female,22.0,10.5,F.C.C. 13534,Southampton,0,2,Friends,Teen,Common_person,0
+2,Mrs,Percy C (Mary Phyllis Elizabeth Miller),Corey,0,0,Female,28.0,10.5,F.C.C. 13534,Southampton,0,2,Friends,Adult,Common_person,0
+2,Mr,Philip Joseph,Stokes,0,0,Male,25.0,10.5,F.C.C. 13540,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Ole Martin,Olsen,0,0,Male,28.0,7.3,Fa 265302,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,William Cahoone Jr,Johnson,0,0,Male,19.0,0.0,LINE,Southampton,0,4,Friends,Teen,Common_person,0
+3,Mr,William Henry,Tornquist,0,0,Male,25.0,0.0,LINE,Southampton,0,4,Friends,Teen,Common_person,1
+3,Mr,Lionel,Leonard,0,0,Male,36.0,0.0,LINE,Southampton,0,4,Friends,Adult,Common_person,0
+3,Mr,Alfred,Johnson,0,0,Male,49.0,0.0,LINE,Southampton,0,4,Friends,Adult,Common_person,0
+3,Mr,Harry,Sadowitz,0,0,Male,28.0,7.6,LP 1588,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mrs,Samuel (Hannah Wizosky),Abelson,1,0,Female,28.0,12.0,P/PP 3381,Cherbourge,1,2,Family,Adult,Common_person,1
+2,Mr,Samuel,Abelson,1,0,Male,30.0,12.0,P/PP 3381,Cherbourge,1,2,Family,Adult,Common_person,0
+1,Mr,John D,Baumann,0,0,Male,28.0,25.9,PC 17318,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mr,James Robert,McGough,0,0,Male,36.0,26.3,PC 17473,Southampton,0,1,Solo,Adult,Common_person,1
+1,Mr,"John Irwin (""Irving"")",Flynn,0,0,Male,36.0,26.4,PC 17474,Southampton,0,1,Solo,Adult,Common_person,1
+1,Mr,Spencer Victor,Silverthorne,0,0,Male,35.0,26.3,PC 17475,Southampton,0,1,Solo,Adult,Common_person,1
+1,Mr,Edward Pennington,Calderhead,0,0,Male,42.0,26.3,PC 17476,Southampton,0,1,Solo,Adult,Common_person,1
+1,Mme,Leontine Pauline,Aubart,0,0,Female,24.0,34.6,PC 17477,Cherbourge,0,2,Friends,Teen,Common_person,1
+1,Mlle,Emma,Sagesser,0,0,Female,24.0,34.6,PC 17477,Cherbourge,0,2,Friends,Teen,Common_person,1
+1,Mlle,"Berthe Antonine (""Mrs de Villiers"")",Mayne,0,0,Female,24.0,49.5,PC 17482,Cherbourge,0,1,Solo,Teen,Common_person,1
+1,Mr,John,Farthing,0,0,Male,28.0,55.4,PC 17483,Southampton,0,4,Friends,Adult,Common_person,0
+1,Miss,Ellen,Bird,0,0,Female,29.0,55.4,PC 17483,Southampton,0,4,Friends,Adult,Common_person,1
+1,Mrs,Isidor (Rosalie Ida Blun),Straus,1,0,Female,63.0,55.4,PC 17483,Southampton,1,4,Family,Senior,Common_person,0
+1,Mr,Isidor,Straus,1,0,Male,67.0,55.4,PC 17483,Southampton,1,4,Family,Senior,Common_person,0
+1,Miss,Laura Mabel,Francatelli,0,0,Female,30.0,28.4,PC 17485,Cherbourge,0,2,Friends,Adult,Common_person,1
+1,Sir,"Cosmo Edmund (""Mr Morgan"")",Duff Gordon,1,0,Male,49.0,28.4,PC 17485,Cherbourge,1,2,Family,Adult,Royals,1
+1,Miss,Edith Corse,Evans,0,0,Female,36.0,31.7,PC 17531,Cherbourge,0,1,Solo,Adult,Common_person,0
+1,Mr,Quigg Edmond,Baxter,0,1,Male,24.0,82.5,PC 17558,Cherbourge,1,3,Family,Teen,Common_person,0
+1,Mrs,Frederick Charles (Mary Helene Baxter),Douglas,1,1,Female,27.0,82.5,PC 17558,Cherbourge,2,3,Family,Adult,Common_person,1
+1,Mrs,James (Helene DeLaudeniere Chaput),Baxter,0,1,Female,50.0,82.5,PC 17558,Cherbourge,1,3,Family,Adult,Common_person,1
+1,Mr,Servando,Ovies y Rodriguez,0,0,Male,28.5,27.7,PC 17562,Cherbourge,0,1,Solo,Adult,Common_person,0
+1,Mrs,William Augustus (Marie Eugenie),Spencer,1,0,Female,28.0,48.8,PC 17569,Cherbourge,1,3,Family,Adult,Common_person,1
+1,Mr,William Augustus,Spencer,1,0,Male,57.0,48.8,PC 17569,Cherbourge,1,3,Family,Adult,Common_person,0
+1,Miss,Elise,Lurette,0,0,Female,58.0,48.8,PC 17569,Cherbourge,0,3,Friends,Adult,Common_person,1
+1,Mr,Hammad,Hassab,0,0,Male,27.0,25.6,PC 17572,Cherbourge,0,3,Friends,Adult,Common_person,1
+1,Mr,Henry Sleeper,Harper,1,0,Male,48.0,25.6,PC 17572,Cherbourge,1,3,Family,Adult,Common_person,1
+1,Mrs,Henry Sleeper (Myna Haxtun),Harper,1,0,Female,49.0,25.6,PC 17572,Cherbourge,1,3,Family,Adult,Common_person,1
+1,Mr,William Crothers,Dulles,0,0,Male,39.0,29.7,PC 17580,Cherbourge,0,1,Solo,Adult,Common_person,0
+1,Mr,George Edward,Graham,0,1,Male,38.0,51.2,PC 17582,Southampton,1,3,Family,Adult,Common_person,0
+1,Miss,Elizabeth W,Shutes,0,0,Female,40.0,51.2,PC 17582,Southampton,0,3,Friends,Adult,Common_person,1
+1,Mrs,William Thompson (Edith Junkins),Graham,0,1,Female,58.0,51.2,PC 17582,Southampton,1,3,Family,Adult,Common_person,1
+1,Mrs,Gertrude Maybelle,Thorne,0,0,Female,28.0,39.6,PC 17585,Cherbourge,0,2,Friends,Adult,Common_person,1
+1,Mr,"George (""Mr George Thorne"")",Rosenshine,0,0,Male,46.0,39.6,PC 17585,Cherbourge,0,2,Friends,Adult,Common_person,0
+1,Mr,Washington Augustus II,Roebling,0,0,Male,31.0,50.5,PC 17590,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mr,Emil,Brandeis,0,0,Male,48.0,50.5,PC 17591,Cherbourge,0,1,Solo,Adult,Common_person,0
+1,Miss,Mary Conover,Lines,0,1,Female,16.0,19.7,PC 17592,Southampton,1,2,Family,Child,Common_person,1
+1,Mrs,Ernest H (Elizabeth Lindsey James),Lines,0,1,Female,51.0,19.7,PC 17592,Southampton,1,2,Family,Adult,Common_person,1
+1,Mr,Victor,Giglio,0,0,Male,24.0,39.6,PC 17593,Cherbourge,0,2,Friends,Teen,Common_person,0
+1,Mr,Benjamin,Guggenheim,0,0,Male,46.0,39.6,PC 17593,Cherbourge,0,2,Friends,Adult,Common_person,0
+1,Mr,Paul Romaine,Chevre,0,0,Male,45.0,29.7,PC 17594,Cherbourge,0,1,Solo,Adult,Common_person,1
+1,Miss,Ann Elizabeth,Isham,0,0,Female,50.0,28.7,PC 17595,Cherbourge,0,1,Solo,Adult,Common_person,0
+1,Mr,Charles H,Natsch,0,1,Male,37.0,29.7,PC 17596,Cherbourge,1,1,Solo,Adult,Common_person,0
+1,Mr,Richard Norris II,Williams,0,1,Male,21.0,30.7,PC 17597,Cherbourge,1,2,Family,Teen,Common_person,1
+1,Mr,Charles Duane,Williams,0,1,Male,51.0,30.7,PC 17597,Cherbourge,1,2,Family,Adult,Common_person,0
+1,Mrs,Alfred (Antoinette),Flegenheim,0,0,Female,28.0,31.7,PC 17598,Southampton,0,1,Solo,Adult,Common_person,1
+1,Mrs,John Bradley (Florence Briggs Thayer),Cumings,1,0,Female,38.0,35.6,PC 17599,Cherbourge,1,2,Family,Adult,Common_person,1
+1,Mr,John Bradley,Cumings,1,0,Male,39.0,35.6,PC 17599,Cherbourge,1,2,Family,Adult,Common_person,0
+1,Mr,William Fisher,Hoyt,0,0,Male,28.0,30.7,PC 17600,Cherbourge,0,1,Solo,Adult,Common_person,0
+1,Don,Manuel E,Uruchurtu,0,0,Male,40.0,27.7,PC 17601,Cherbourge,0,1,Solo,Adult,Royals,0
+1,Mrs,Martin (Elizabeth L. Barrett),Rothschild,1,0,Female,54.0,29.7,PC 17603,Cherbourge,1,2,Family,Adult,Common_person,1
+1,Mr,Martin,Rothschild,1,0,Male,55.0,29.7,PC 17603,Cherbourge,1,2,Family,Adult,Common_person,0
+1,Mr,Edgar Joseph,Meyer,1,0,Male,28.0,41.1,PC 17604,Cherbourge,1,2,Family,Adult,Common_person,0
+1,Mrs,Edgar Joseph (Leila Saks),Meyer,1,0,Female,28.0,41.1,PC 17604,Cherbourge,1,2,Family,Adult,Common_person,1
+1,Mr,Albert A,Stewart,0,0,Male,28.0,27.7,PC 17605,Cherbourge,0,1,Solo,Adult,Common_person,0
+1,Mrs,Edward (Helen Churchill Hungerford),Candee,0,0,Female,53.0,27.4,PC 17606,Cherbourge,0,1,Solo,Adult,Common_person,1
+1,Mr,George Alexander Lucien,Rheims,0,0,Male,28.0,39.6,PC 17607,Southampton,0,1,Solo,Adult,Common_person,1
+1,Master,John Borie,Ryerson,2,2,Male,13.0,37.5,PC 17608,Cherbourge,4,7,Family,Child,Royals,1
+1,Miss,Emily Borie,Ryerson,2,2,Female,18.0,37.5,PC 17608,Cherbourge,4,7,Family,Teen,Common_person,1
+1,Miss,"Susan Parker ""Suzette""",Ryerson,2,2,Female,21.0,37.5,PC 17608,Cherbourge,4,7,Family,Teen,Common_person,1
+1,Miss,Victorine,Chaudanson,0,0,Female,36.0,37.5,PC 17608,Cherbourge,0,7,Friends,Adult,Common_person,1
+1,Miss,Grace Scott,Bowen,0,0,Female,45.0,37.5,PC 17608,Cherbourge,0,7,Friends,Adult,Common_person,1
+1,Mrs,Arthur Larned (Emily Maria Borie),Ryerson,1,3,Female,48.0,37.5,PC 17608,Cherbourge,4,7,Family,Adult,Common_person,1
+1,Mr,Arthur Larned,Ryerson,1,3,Male,61.0,37.5,PC 17608,Cherbourge,4,7,Family,Senior,Common_person,0
+1,Mr,Ramon,Artagaveytia,0,0,Male,71.0,49.5,PC 17609,Cherbourge,0,1,Solo,Senior,Common_person,0
+1,Mrs,James Joseph (Margaret Tobin),Brown,0,0,Female,44.0,27.7,PC 17610,Cherbourge,0,1,Solo,Adult,Common_person,1
+1,Mrs,Henry William (Clara Heinsheimer),Frauenthal,1,0,Female,28.0,66.8,PC 17611,Southampton,1,2,Family,Adult,Common_person,1
+1,Dr,Henry William,Frauenthal,2,0,Male,50.0,66.8,PC 17611,Southampton,2,2,Family,Adult,"['Dr', 'Rev']",1
+1,Mr,Ervin G,Lewy,0,0,Male,28.0,27.7,PC 17612,Cherbourge,0,1,Solo,Adult,Common_person,0
+1,Miss,Edith Louise,Rosenbaum,0,0,Female,33.0,27.7,PC 17613,Cherbourge,0,1,Solo,Adult,Common_person,1
+1,Mr,George B,Goldschmidt,0,0,Male,71.0,34.7,PC 17754,Cherbourge,0,1,Solo,Senior,Common_person,0
+1,Mr,Gustave J,Lesurer,0,0,Male,35.0,128.1,PC 17755,Cherbourge,0,4,Friends,Adult,Common_person,1
+1,Miss,Anna,Ward,0,0,Female,35.0,128.1,PC 17755,Cherbourge,0,4,Friends,Adult,Common_person,1
+1,Mr,Thomas Drake Martinez,Cardeza,0,1,Male,36.0,128.1,PC 17755,Cherbourge,1,4,Family,Adult,Common_person,1
+1,Mrs,James Warburton Martinez (Charlotte Wardle Drake),Cardeza,0,1,Female,58.0,128.1,PC 17755,Cherbourge,1,4,Family,Adult,Common_person,1
+1,Mr,Alexander Taylor Jr,Compton,1,1,Male,37.0,27.7,PC 17756,Cherbourge,2,3,Family,Adult,Common_person,0
+1,Miss,Sara Rebecca,Compton,1,1,Female,39.0,27.7,PC 17756,Cherbourge,2,3,Family,Adult,Common_person,1
+1,Mrs,Alexander Taylor (Mary Eliza Ingersoll),Compton,0,2,Female,64.0,27.7,PC 17756,Cherbourge,2,3,Family,Senior,Common_person,1
+1,Mrs,John Jacob (Madeleine Talmadge Force),Astor,1,0,Female,18.0,45.5,PC 17757,Cherbourge,1,5,Family,Teen,Common_person,1
+1,Mr,Victor,Robbins,0,0,Male,28.0,45.5,PC 17757,Cherbourge,0,5,Friends,Adult,Common_person,0
+1,Miss,Caroline Louise,Endres,0,0,Female,38.0,45.5,PC 17757,Cherbourge,0,5,Friends,Adult,Common_person,1
+1,Miss,Rosalie,Bidois,0,0,Female,42.0,45.5,PC 17757,Cherbourge,0,5,Friends,Adult,Common_person,1
+1,Col,John Jacob,Astor,1,0,Male,47.0,45.5,PC 17757,Cherbourge,1,5,Family,Adult,"['Dr', 'Rev']",0
+1,Mrs,Victor de Satode (Maria Josefa Perez de Soto y Vallejo),Penasco y Castellana,1,0,Female,17.0,36.3,PC 17758,Cherbourge,1,3,Family,Teen,Common_person,1
+1,Mr,Victor de Satode,Penasco y Castellana,1,0,Male,18.0,36.3,PC 17758,Cherbourge,1,3,Family,Teen,Common_person,0
+1,Dona,Fermina,Oliva y Ocana,0,0,Female,39.0,36.3,PC 17758,Cherbourge,0,3,Friends,Adult,Royals,1
+1,Mr,William Bertram,Greenfield,0,1,Male,23.0,31.7,PC 17759,Cherbourge,1,2,Family,Teen,Common_person,1
+1,Mrs,Leo David (Blanche Strouse),Greenfield,0,1,Female,45.0,31.7,PC 17759,Cherbourge,1,2,Family,Adult,Common_person,1
+1,Mr,Sante,Ringhini,0,0,Male,22.0,33.9,PC 17760,Cherbourge,0,4,Friends,Teen,Common_person,0
+1,Miss,Amelia,Bissette,0,0,Female,35.0,33.9,PC 17760,Southampton,0,4,Friends,Adult,Common_person,1
+1,Miss,Marie Grice,Young,0,0,Female,36.0,33.9,PC 17760,Cherbourge,0,4,Friends,Adult,Common_person,1
+1,Mrs,John Stuart (Ella Holmes),White,0,0,Female,55.0,33.9,PC 17760,Cherbourge,0,4,Friends,Adult,Common_person,1
+1,Miss,Bertha,LeRoy,0,0,Female,30.0,35.5,PC 17761,Cherbourge,0,3,Friends,Adult,Common_person,1
+1,Mrs,Walter Donald (Mahala Dutton),Douglas,1,0,Female,48.0,35.5,PC 17761,Cherbourge,1,3,Family,Adult,Common_person,1
+1,Mr,Walter Donald,Douglas,1,0,Male,50.0,35.5,PC 17761,Cherbourge,1,3,Family,Adult,Common_person,0
+3,Mr,Karl Ivar Sven,Berglund,0,0,Male,22.0,9.4,PP 4348,Southampton,0,1,Solo,Teen,Common_person,0
+3,Miss,Beatrice Irene,Sandstrom,1,1,Female,1.0,5.6,PP 9549,Southampton,2,3,Family,Infant,Common_person,1
+3,Miss,Marguerite Rut,Sandstrom,1,1,Female,4.0,5.6,PP 9549,Southampton,2,3,Family,Child,Common_person,1
+3,Mrs,Hjalmar (Agnes Charlotta Bengtsson),Sandstrom,0,2,Female,24.0,5.6,PP 9549,Southampton,2,3,Family,Teen,Common_person,1
+3,Mr,William John,Rogers,0,0,Male,28.0,8.0,S.C./A.4. 23567,Southampton,0,1,Solo,Adult,Common_person,0
+2,Master,Andre,Mallet,0,2,Male,1.0,12.3,S.C./PARIS 2079,Cherbourge,2,3,Family,Infant,Royals,1
+2,Mrs,Albert (Antoinette Magnin),Mallet,1,1,Female,24.0,12.3,S.C./PARIS 2079,Cherbourge,2,3,Family,Teen,Common_person,1
+2,Mr,Albert,Mallet,1,1,Male,31.0,12.3,S.C./PARIS 2079,Cherbourge,2,3,Family,Adult,Common_person,0
+2,Miss,Alice Frances Louisa,Phillips,0,1,Female,21.0,10.5,S.O./P.P. 2,Southampton,1,2,Family,Teen,Common_person,1
+2,Mr,Escott Robert,Phillips,0,1,Male,43.0,10.5,S.O./P.P. 2,Southampton,1,2,Family,Adult,Common_person,0
+3,Mr,Simon,Lithman,0,0,Male,28.0,7.6,S.O./P.P. 251,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,Thomas Charles,Mudd,0,0,Male,16.0,5.2,S.O./P.P. 3,Southampton,0,2,Friends,Child,Common_person,0
+2,Mrs,(Mary),Mack,0,0,Female,57.0,5.2,S.O./P.P. 3,Southampton,0,2,Friends,Adult,Common_person,0
+3,Mr,Edward,Willey,0,0,Male,28.0,7.6,S.O./P.P. 751,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Joseph,Duquemin,0,0,Male,24.0,7.6,S.O./P.P. 752,Southampton,0,1,Solo,Teen,Common_person,1
+2,Mr,Percy William,Deacon,0,0,Male,17.0,10.5,S.O.C. 14879,Southampton,0,7,Friends,Teen,Common_person,0
+2,Mr,Charles Henry,Davies,0,0,Male,18.0,10.5,S.O.C. 14879,Southampton,0,7,Friends,Teen,Common_person,0
+2,Mr,William,Dibden,0,0,Male,18.0,10.5,S.O.C. 14879,Southampton,0,7,Friends,Teen,Common_person,0
+2,Mr,Stanley George,Hickman,2,0,Male,21.0,10.5,S.O.C. 14879,Southampton,2,7,Family,Teen,Common_person,0
+2,Mr,Ambrose Jr,Hood,0,0,Male,21.0,10.5,S.O.C. 14879,Southampton,0,7,Friends,Teen,Common_person,0
+2,Mr,Leonard Mark,Hickman,2,0,Male,24.0,10.5,S.O.C. 14879,Southampton,2,7,Family,Teen,Common_person,0
+2,Mr,Lewis,Hickman,2,0,Male,32.0,10.5,S.O.C. 14879,Southampton,2,7,Family,Adult,Common_person,0
+2,Rev,Robert James,Bateman,0,0,Male,51.0,12.5,S.O.P. 1166,Southampton,0,1,Solo,Adult,"['Dr', 'Rev']",0
+3,Mr,Ernest James,Crease,0,0,Male,19.0,8.2,S.P. 3464,Southampton,0,1,Solo,Teen,Common_person,0
+2,Mr,George,Harris,0,0,Male,62.0,10.5,S.W./PP 752,Southampton,0,1,Solo,Senior,Common_person,1
+2,Mr,Clifford Richard,Parker,0,0,Male,28.0,10.5,SC 14888,Southampton,0,1,Solo,Adult,Common_person,0
+2,Miss,Bertha,Lehmann,0,0,Female,17.0,12.0,SC 1748,Cherbourge,0,1,Solo,Teen,Common_person,1
+2,Mr,Serafino Emilio,Mangiavacchi,0,0,Male,28.0,15.6,SC/A.3 2861,Cherbourge,0,1,Solo,Adult,Common_person,0
+3,Mr,Evan,Davies,0,0,Male,22.0,8.0,SC/A4 23568,Southampton,0,1,Solo,Teen,Common_person,0
+2,Mrs,John Henry (Sara Elizabeth Lawry),Chapman,1,0,Female,29.0,13.0,SC/AH 29037,Southampton,1,2,Family,Adult,Common_person,0
+2,Mr,John Henry,Chapman,1,0,Male,37.0,13.0,SC/AH 29037,Southampton,1,2,Family,Adult,Common_person,0
+2,Mrs,Charles Alexander (Alice Adelaide Slow),Louch,1,0,Female,42.0,13.0,SC/AH 3085,Southampton,1,2,Family,Adult,Common_person,1
+2,Mr,Charles Alexander,Louch,1,0,Male,50.0,13.0,SC/AH 3085,Southampton,1,2,Family,Adult,Common_person,0
+2,Mrs,Amin S (Marie Marthe Thuillard),Jerwan,0,0,Female,23.0,13.8,SC/AH Basle 541,Cherbourge,0,1,Solo,Teen,Common_person,1
+2,Mr,Rene,Pernot,0,0,Male,28.0,15.0,SC/PARIS 2131,Cherbourge,0,1,Solo,Adult,Common_person,0
+2,Mr,Emile,Richard,0,0,Male,23.0,15.0,SC/PARIS 2133,Cherbourge,0,1,Solo,Teen,Common_person,0
+2,Mr,Julian,Padro y Manent,0,0,Male,28.0,13.9,SC/PARIS 2146,Cherbourge,0,1,Solo,Adult,Common_person,1
+2,Mr,Emilio,Pallas y Castello,0,0,Male,29.0,13.9,SC/PARIS 2147,Cherbourge,0,1,Solo,Adult,Common_person,1
+2,Miss,Florentina,Duran y More,1,0,Female,30.0,13.9,SC/PARIS 2148,Cherbourge,1,1,Solo,Adult,Common_person,1
+2,Miss,Asuncion,Duran y More,1,0,Female,27.0,13.9,SC/PARIS 2149,Cherbourge,1,1,Solo,Adult,Common_person,1
+2,Mr,"Edwin ""Frederick""",Wheeler,0,0,Male,28.0,12.9,SC/PARIS 2159,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,"Alfred (""Baron von Drachstedt"")",Nourney,0,0,Male,20.0,13.9,SC/PARIS 2166,Cherbourge,0,1,Solo,Teen,Common_person,1
+2,Mrs,Sebastiano (Argenia Genovesi),del Carlo,1,0,Female,24.0,13.8,SC/PARIS 2167,Cherbourge,1,2,Family,Teen,Common_person,1
+2,Mr,Sebastiano,del Carlo,1,0,Male,29.0,13.8,SC/PARIS 2167,Cherbourge,1,2,Family,Adult,Common_person,0
+2,Mr,Franz,Pulbaum,0,0,Male,27.0,15.0,SC/PARIS 2168,Cherbourge,0,1,Solo,Adult,Common_person,0
+2,Miss,Louise,Laroche,1,2,Female,1.0,10.4,SC/Paris 2123,Cherbourge,3,4,Family,Infant,Common_person,1
+2,Miss,Simonne Marie Anne Andree,Laroche,1,2,Female,3.0,10.4,SC/Paris 2123,Cherbourge,3,4,Family,Child,Common_person,1
+2,Mrs,Joseph (Juliette Marie Louise Lafargue),Laroche,1,2,Female,22.0,10.4,SC/Paris 2123,Cherbourge,3,4,Family,Teen,Common_person,1
+2,Mr,Joseph Philippe Lemercier,Laroche,1,2,Male,25.0,10.4,SC/Paris 2123,Cherbourge,3,4,Family,Teen,Common_person,0
+2,Mr,Rene Jacques,Levy,0,0,Male,36.0,12.9,SC/Paris 2163,Cherbourge,0,1,Solo,Adult,Common_person,0
+2,Mr,George Henry,Hunt,0,0,Male,33.0,12.3,SCO/W 1585,Southampton,0,1,Solo,Adult,Common_person,0
+2,Miss,Bertha,Ilett,0,0,Female,17.0,10.5,SO/C 14885,Southampton,0,1,Solo,Teen,Common_person,1
+3,Mr,Simon Sivertsen,Saether,0,0,Male,38.5,7.2,SOTON/O.Q. 3101262,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Nathan,Goldsmith,0,0,Male,41.0,7.8,SOTON/O.Q. 3101263,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Jose Neto,Jardin,0,0,Male,28.0,7.0,SOTON/O.Q. 3101305,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Manuel Estanslas,Goncalves,0,0,Male,38.0,7.0,SOTON/O.Q. 3101306,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Domingos Fernandeo,Coelho,0,0,Male,20.0,7.0,SOTON/O.Q. 3101307,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Luigi,Finoli,0,0,Male,28.0,7.0,SOTON/O.Q. 3101308,Southampton,0,1,Solo,Adult,Common_person,1
+3,Mr,Ali,Assam,0,0,Male,23.0,7.0,SOTON/O.Q. 3101309,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Adola,Asim,0,0,Male,35.0,7.0,SOTON/O.Q. 3101310,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Ahmed,Ali,0,0,Male,24.0,7.0,SOTON/O.Q. 3101311,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,William,Ali,0,0,Male,25.0,7.0,SOTON/O.Q. 3101312,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Charles (Charles Fardon),Franklin,0,0,Male,28.0,7.2,SOTON/O.Q. 3101314,Southampton,0,1,Solo,Adult,Common_person,0
+3,Master,Alfred Edward,Peacock,1,1,Male,0.8,4.6,SOTON/O.Q. 3101315,Southampton,2,3,Family,Infant,Royals,0
+3,Miss,Treasteall,Peacock,1,1,Female,3.0,4.6,SOTON/O.Q. 3101315,Southampton,2,3,Family,Child,Common_person,0
+3,Mrs,Benjamin (Edith Nile),Peacock,0,2,Female,26.0,4.6,SOTON/O.Q. 3101315,Southampton,2,3,Family,Adult,Common_person,0
+3,Mr,Berk (Berk Trembisky),Pickard,0,0,Male,32.0,8.0,SOTON/O.Q. 392078,Southampton,0,1,Solo,Adult,Common_person,1
+3,Miss,(Marion Ogden),Meanwell,0,0,Female,28.0,8.0,SOTON/O.Q. 392087,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Iisakki Antino Aijo,Nirva,0,0,Male,41.0,7.1,SOTON/O2 3101272,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Abraham August Johannes,Abrahamsson,0,0,Male,20.0,7.9,SOTON/O2 3101284,Southampton,0,1,Solo,Teen,Common_person,1
+3,Mr,Ilmari Rudolf,Alhomaki,0,0,Male,20.0,7.9,SOTON/O2 3101287,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,James,Webber,0,0,Male,28.0,8.0,SOTON/OQ 3101316,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Einar,Windelov,0,0,Male,21.0,7.2,SOTON/OQ 3101317,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Henry Jr,Sutehall,0,0,Male,25.0,7.0,SOTON/OQ 392076,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,John,Simmons,0,0,Male,28.0,8.0,SOTON/OQ 392082,Southampton,0,1,Solo,Adult,Common_person,0
+3,Miss,Jennie,Drapkin,0,0,Female,23.0,8.0,SOTON/OQ 392083,Southampton,0,1,Solo,Teen,Common_person,1
+3,Mr,Selman Francis,Slocovski,0,0,Male,28.0,8.0,SOTON/OQ 392086,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Victor Francis,Sunderland,0,0,Male,16.0,8.0,SOTON/OQ 392089,Southampton,0,1,Solo,Child,Common_person,1
+3,Mr,Harry,Corn,0,0,Male,30.0,8.0,SOTON/OQ 392090,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Kalle Edvard,Makinen,0,0,Male,29.0,7.9,STON/O 2. 3101268,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Johan Julian,Sundman,0,0,Male,44.0,7.9,STON/O 2. 3101269,Southampton,0,1,Solo,Adult,Common_person,1
+3,Mr,Matti,Rintamaki,0,0,Male,35.0,7.1,STON/O 2. 3101273,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Nikolai Erland,Kallio,0,0,Male,17.0,7.1,STON/O 2. 3101274,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Matti Alexanteri,Maenpaa,0,0,Male,22.0,7.1,STON/O 2. 3101275,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Antti Wilhelm,Sivola,0,0,Male,21.0,7.9,STON/O 2. 3101280,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Eino William,Lindqvist,1,0,Male,20.0,7.9,STON/O 2. 3101285,Southampton,1,1,Solo,Teen,Common_person,1
+3,Mr,Eiriik,Jussila,0,0,Male,32.0,7.9,STON/O 2. 3101286,Southampton,0,1,Solo,Adult,Common_person,1
+3,Mr,Juho,Stranden,0,0,Male,31.0,7.9,STON/O 2. 3101288,Southampton,0,1,Solo,Adult,Common_person,1
+3,Mr,Juha,Niskanen,0,0,Male,39.0,7.9,STON/O 2. 3101289,Southampton,0,1,Solo,Adult,Common_person,1
+3,Mr,Nikolai Johannes,Peltomaki,0,0,Male,25.0,7.9,STON/O 2. 3101291,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Antti Gustaf,Leinonen,0,0,Male,32.0,7.9,STON/O 2. 3101292,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Juho,Tikkanen,0,0,Male,32.0,7.9,STON/O 2. 3101293,Southampton,0,1,Solo,Adult,Common_person,0
+3,Mr,Edvard,Pekoniemi,0,0,Male,21.0,7.9,STON/O 2. 3101294,Southampton,0,1,Solo,Teen,Common_person,0
+3,Miss,Ida Livija,Ilmakangas,1,0,Female,27.0,7.9,STON/O2. 3101270,Southampton,1,1,Solo,Adult,Common_person,0
+3,Miss,Pieta Sofia,Ilmakangas,1,0,Female,25.0,7.9,STON/O2. 3101271,Southampton,1,1,Solo,Teen,Common_person,0
+3,Mrs,Pekka Pietari (Elin Matilda Dolck),Hakkarainen,1,0,Female,24.0,7.9,STON/O2. 3101279,Southampton,1,2,Family,Teen,Common_person,1
+3,Mr,Pekka Pietari,Hakkarainen,1,0,Male,28.0,7.9,STON/O2. 3101279,Southampton,1,2,Family,Adult,Common_person,0
+3,Miss,Laina,Heikkinen,0,0,Female,26.0,7.9,STON/O2. 3101282,Southampton,0,1,Solo,Adult,Common_person,1
+3,Miss,Eliina,Honkanen,0,0,Female,27.0,7.9,STON/O2. 3101283,Southampton,0,1,Solo,Adult,Common_person,1
+3,Miss,Wendla Maria,Heininen,0,0,Female,23.0,7.9,STON/O2. 3101290,Southampton,0,1,Solo,Teen,Common_person,0
+3,Mr,Henry John,Spinner,0,0,Male,32.0,8.0,STON/OQ. 369943,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mr,William John,Mellors,0,0,Male,19.0,10.5,SW/PP 751,Southampton,0,1,Solo,Teen,Common_person,1
+2,Miss,Lucy,Ridsdale,0,0,Female,50.0,10.5,W./C. 14258,Southampton,0,1,Solo,Adult,Common_person,1
+2,Mr,Percy Thomas,Oxenham,0,0,Male,22.0,10.5,W./C. 14260,Southampton,0,1,Solo,Teen,Common_person,1
+2,Mr,Reginald Charles,Coleridge,0,0,Male,29.0,10.5,W./C. 14263,Southampton,0,1,Solo,Adult,Common_person,0
+2,Mrs,(Selena Rogers),Cook,0,0,Female,22.0,10.5,W./C. 14266,Southampton,0,1,Solo,Teen,Common_person,1
+3,Master,"William Arthur ""Willie""",Johnston,1,2,Male,28.0,5.8,W./C. 6607,Southampton,3,4,Family,Adult,Royals,0
+3,Miss,"Catherine Helen ""Carrie""",Johnston,1,2,Female,28.0,5.8,W./C. 6607,Southampton,3,4,Family,Adult,Common_person,0
+3,Mr,Andrew G,Johnston,1,2,Male,28.0,5.8,W./C. 6607,Southampton,3,4,Family,Adult,Common_person,0
+3,Mrs,"Andrew G (Elizabeth ""Lily"" Watson)",Johnston,1,2,Female,28.0,5.8,W./C. 6607,Southampton,3,4,Family,Adult,Common_person,0
+3,Miss,"Robina Maggie ""Ruby""",Ford,2,2,Female,9.0,6.9,W./C. 6608,Southampton,4,5,Family,Child,Common_person,0
+3,Mr,William Neal,Ford,1,3,Male,16.0,6.9,W./C. 6608,Southampton,4,5,Family,Child,Common_person,0
+3,Mr,Edward Watson,Ford,2,2,Male,18.0,6.9,W./C. 6608,Southampton,4,5,Family,Teen,Common_person,0
+3,Miss,"Doolina Margaret ""Daisy""",Ford,2,2,Female,21.0,6.9,W./C. 6608,Southampton,4,5,Family,Teen,Common_person,0
+3,Mrs,Edward (Margaret Ann Watson),Ford,1,3,Female,48.0,6.9,W./C. 6608,Southampton,4,5,Family,Adult,Common_person,0
+3,Miss,Alice Phoebe,Harknett,0,0,Female,28.0,7.6,W./C. 6609,Southampton,0,1,Solo,Adult,Common_person,0
+1,Mr,Herbert Fuller,Chaffee,1,0,Male,46.0,30.6,W.E.P. 5734,Southampton,1,2,Family,Adult,Common_person,0
+1,Mrs,Herbert Fuller (Carrie Constance Toogood),Chaffee,1,0,Female,47.0,30.6,W.E.P. 5734,Southampton,1,2,Family,Adult,Common_person,1
+2,Mr,Walter,Harris,0,0,Male,30.0,10.5,W/C 14208,Southampton,0,1,Solo,Adult,Common_person,0
+1,Miss,Harriet R,Crosby,0,2,Female,36.0,35.5,WE/P 5735,Southampton,2,2,Family,Adult,Common_person,1
+1,Capt,Edward Gifford,Crosby,1,1,Male,70.0,35.5,WE/P 5735,Southampton,2,2,Family,Senior,"['Dr', 'Rev']",0
